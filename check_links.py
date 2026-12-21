@@ -17,5 +17,5 @@ for key, url in json.loads(open("check_urls.json", encoding="utf-8").read()).ite
         rec["head"] = txt[:6000]
         rec["closed"] = bool(re.search(r"No longer accepting applications|המשרה אינה פעילה|המשרה לא נמצאה|משרה זו אינה|הוסרה|לא קיימת|not found|expired", txt, re.I))
     out.append(rec)
-    time.sleep(5 if "linkedin" in target else 1.5)
+    time.sleep(25 if "linkedin" in target else 1.5)
 json.dump(out, open("data/linkcheck.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
