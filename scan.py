@@ -28,6 +28,7 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA, "Accept-Language": "he-IL,he;q=0.9,en;q=0.8"})
 
 MAX_JOB_PAGES = 220   # per run, across all sites
+MAX_LINKEDIN_PAGES = 25   # LinkedIn rate-limits hard; the rest wait for the next run
 TEXT_LIMIT = 3500     # characters kept from each job page
 SEEN_DAYS = 45        # forget keys after this many days
 
@@ -61,7 +62,11 @@ def search_linkedin(query, log):
     """LinkedIn guest search (no login). Slow on purpose: it returns 429 when hurried."""
     found = {}
     for start in (0, 10):
-        r = get(f"{LI_BASE}/seeMoreJobPostings/search?keywords={quote(query)}&location={quote(LI_LOCATION)}&f_TPR=r604800&start={start}")
+        url = f"{LI_BASE}/seeMoreJobPostings/search?keywords={quote(query)}&location={quote(LI_LOCATION)}&f_TPR=r604800&start={start}"
+        r = get(url)
+        if r is not None and r.status_code == 429:
+            time.sleep(40)
+            r = get(url)
         if r is None or r.status_code != 200:
             log.append(f"linkedin '{query}' start {start}: {getattr(r, 'status_code', 'no response')}")
             break
@@ -169,8 +174,15 @@ def main():
     new = [c for k, c in candidates.items() if k not in seen and (not c["listTitle"] or relevant.search(c["listTitle"]))]
     log.append(f"after title filter: {len(new)} new of {len(candidates)}")
     jobs = []
+    li_pages = li_429 = 0
     for c in new[:MAX_JOB_PAGES]:
+        if c["site"] == "linkedin":
+            if li_pages >= MAX_LINKEDIN_PAGES or li_429 >= 3:
+                continue  # stays unseen; the next run picks it up
+            li_pages += 1
         r = get(c.pop("fetchUrl", None) or c["url"])
+        if c["site"] == "linkedin":
+            li_429 = li_429 + 1 if (r is None or r.status_code == 429) else 0
         if r is None:
             c.update(ok=False, status=None)
         else:
@@ -181,8 +193,9 @@ def main():
         if c["site"] == "linkedin" and c.get("status") in (429, None):
             continue  # rate-limited: leave it unseen so the next run retries it
         seen[c["key"]] = now.isoformat()
-        time.sleep(random.uniform(4.0, 7.0) if c["site"] == "linkedin" else random.uniform(0.8, 1.6))
+        time.sleep(random.uniform(8.0, 12.0) if c["site"] == "linkedin" else random.uniform(0.8, 1.6))
 
+    log.append(f"linkedin pages opened: {li_pages}" + (" (stopped after repeated 429)" if li_429 >= 3 else ""))
     out = {
         "generatedAt": now.isoformat(),
         "searchResults": len(candidates),
