@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T15:43:13.350114+00:00",
- "searchResults": 683,
- "newJobs": 53,
+ "generatedAt": "2026-12-29T15:49:20.455647+00:00",
+ "searchResults": 712,
+ "newJobs": 16,
  "skippedOverLimit": 0,
  "log": [
   "alljobs 'סטודנט ניהול מוצר': 30 results",
@@ -30,15 +30,13 @@
   "drushim 'Sales Operations student': 25 results",
   "drushim 'Product Marketing student': 25 results",
   "drushim 'BizOps student': 25 results",
-  "linkedin 'product student' start 0: 429",
-  "linkedin 'product student': 0 results",
-  "linkedin 'industrial engineering student' start 0: 429",
-  "linkedin 'industrial engineering student': 0 results",
+  "linkedin 'product student': 20 results",
+  "linkedin 'industrial engineering student': 20 results",
   "linkedin 'business analyst student': 20 results",
-  "linkedin 'operations student' start 0: 429",
-  "linkedin 'operations student': 0 results",
+  "linkedin 'operations student': 20 results",
   "linkedin 'AI student': 20 results",
-  "linkedin 'סטודנט תעשייה וניהול': 20 results",
+  "linkedin 'סטודנט תעשייה וניהול' start 0: 429",
+  "linkedin 'סטודנט תעשייה וניהול': 0 results",
   "alljobs 'סטודנט UX': 30 results",
   "alljobs 'סטודנט UI': 30 results",
   "alljobs 'מעצב UX UI': 30 results",
@@ -58,46 +56,121 @@
   "linkedin 'UX UI designer student': 20 results",
   "linkedin 'graphic designer student': 20 results",
   "linkedin 'product designer intern': 3 results",
-  "linkedin 'motion designer' start 10: 429",
-  "linkedin 'motion designer': 10 results",
-  "after title filter: 53 new of 683"
+  "linkedin 'motion designer': 20 results",
+  "after title filter: 56 new of 712",
+  "linkedin pages opened: 16 (stopped after repeated 429)"
  ],
  "jobs": [
   {
-   "key": "aj8962143",
-   "site": "alljobs",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8962143",
-   "listTitle": "סטודנט/ית לניהול פרויקטים",
-   "query": "סטודנט ניהול מוצר",
+   "key": "li4505555885",
+   "site": "linkedin",
+   "listTitle": "Junior Product Manager",
+   "query": "product student",
+   "url": "https://www.linkedin.com/jobs/view/4505555885/",
    "people": [
     "lior"
    ],
    "ok": true,
    "status": 200,
-   "pageTitle": "דרושים סטודנט/ית לניהול פרויקטים ברמלה | AllJobs | משרה 8962143",
-   "text": "דרושים סטודנט/ית לניהול פרויקטים ברמלה | AllJobs | משרה 8962143 דרושים » סטודנטים » סטודנט/ית לניהול פרויקטים משרות על המפה בדיקת קורות חיים הפוך ללקוח VIP כדי לצפות במשרות בקליק, העלה קובץ קורות חיים: הכנס שם לקובץ קורות חיים המשך רגע, משהו חסר! נשאר לך להשלים רק עוד פרט אחד: איפה אתה גר: שירות זה פתוח ללקוחות בלבד במה היית רוצה לעבוד? איפה היית רוצה לעבוד? דרושים רכש ולוגיסטיקה סטודנטים להנדסת תעשייה וניהול סטודנטים כל החברות דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה לפני 1 שעות סטודנט/ית לניהול פרויקטים חברה חסויה מיקום המשרה: רמלה סוג משרה: משרה חלקית ו מתאים גם לסטודנטים * מעקב ובקרה לפרויקטים רוחביים. * הוצאת סיכומי דיון. * הכנת מצגות וסיכומי פעילות חודשי/ רבעוני/ שנתי. * ריכוז נתונים תפעוליים והצגתם כשנדרש. * ביצוע מטלות נוספות בהתאם להוצאות הממונה. דרישות: * סטודנט/ית לתואר ראשון להנדסת תעשייה וניהול/ מנהל עסקים / כלכלה/ תארים אחרים יבחנו ביחס לניסיון ויכולות המועמד - חובה. * רקע תעסוקתי בניהול פרויקטים - יתרון. * יכולות גבוהות של סדר, ארגון, תעדוף משימות ובקרה למול מתודולוגיות תכנון וניהול פרויקטים. * יכולת גבוהה של למידה, ניתוח נתונים, אבחנה בין עיקר לטפל והסקת מסקנות. * יכולת עבודה עם ריבוי ממשקים. * יחסי אנוש, יכולת עבודה בצוות ותודעת שירות גבוהה. * שליטה בתוכנות מחשב רלוונטיות (ms- project, office) * ראייה מערכתית ורחבה ויכולת תכלול ואינטגרציה. * יכולת דיוק וירידה לפרטים. * זריזות ונחישות. * יכולת תכנון טובה לטווח קצר וארוך. * יכולת הבחנה בין עיקר לטפל. * יצירתיות בפתרון בעיות. * תודעת שירות וגישה פרואקטיבית. המשרה מיועדת לנשים ולגברים כאחד. הסתר הגשת מועמדות הגש מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8962143 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה שלח משרה למייל דיווח על תוכן לא הולם או מפלה משרות דומות שיכולות לעניין אותך דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה 2 ימים לחברה ממשלתית דרוש /ה סטודנט /ית לתעשייה וניהול תומר חברה ממשלתית בע\"מ מיקום המשרה: רמלה סוג משרה: משרה חלקית ומתאים גם לסטודנטים * אחריות מקצועית על יישום, תחזוקה של מערכת QMS ומנ\"ה לניהול דפי בחינה ומפרטי חומרים למעבדות בהתאם למפרטי רכש ותקני איכות. * ניהול דפי האיכות במפעל מרוכבים ועדכונם בהתאם לצורך. * עבודה עם מערכות מידע, תקנים ונהלים. * ניהול חריגות ואי התאמות כולל ביצוע מעקב ובקרה במערכת QMS. * ניהול פקודות עבודה ותחזוקתן משלב הפתיחה ועד הסגירה הלוגיסטית, כולל וידוא ניפוקים ודיווחי שעות. דרישות: * סטודנט/ית להנדסאי/הנדסת תעשיה וניהול. * ידע וניסיון במערכות מידע/מערכות מחשב/יישומי אופיס. * יתרת לימודים של שנתיים לפחות. * זמינות לעבודה 2-3 ימי עבודה בשבוע. * יחסי אנוש טובים. * יכולות גבוהות בסדר, ארגון, מעקב ובקרה. * ראייה מערכתית במקביל ליכולת להעמיק בפרטים. * יכולת לעבוד בצורה מסודרת בהיצמדות לנהלים והוראות העבודה. המשרה מיועדת לנשים ולגברים כאחד. לעוד משרות ומידע על תומר חברה ממשלתית בע\"מ > עוד ... הגשת מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8870237 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה שלח משרה למייל דיווח על תוכן לא הול",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
+   "pageTitle": "",
+   "text": "Junior Product Manager Mize Tel Aviv-Yafo לפני ‏1‏ ‏יום‏ מעל 200 מועמדים ראה מי Mize שכר עבור תַפְקִיד זה הגשת מועמדות שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Mize is a Fintech-travel start-up that uses high-end technology to solve some of the huge challenges of the evolving travel industry and provide real financial value to our network of clients, including more than 200 international clients generating $16 Billion in sales annually. Our headquarters are in Tel Aviv, and we have offices in Argentina, Spain, UK, US, and India. Each member of our team is an all-around player that influences the product from overall experience to development, and you'll be no different. We’re looking for a junior product manager to join our growing Product team at Mize. In this role, you’ll be the go-to person for product-related requests and day-to-day issues coming from across the organization. You’ll work closely with Product Managers, R&D, Customer Success, Finance and other business teams to investigate problems, understand product behavior, and ensure requests are handled efficiently. This is a hands-on, analytical role, ideal for someone at the beginning of their product career who has strong logical thinking, excellent organizational skills and a natural curiosity about how systems work. You'll gain in-depth exposure to a complex B2B product, take ownership of real product challenges, and have the opportunity to grow into independent projects and additional product domains over time. What You'll Do Own incoming product requests: Manage and prioritize product-related tickets and requests from teams across the organization, ensuring clear communication and timely resolution. Investigate product issues: Troubleshoot ongoing product problems, analyze their root causes, and work closely with Product, R&D and QA to drive solutions. Understand product logic: Develop a deep understanding of our product flows, configurations, data and the business logic behind them. Bridge business and technology: Translate business needs and operational challenges into clear product requirements and actionable insights. Improve internal processes: Identify workflow gaps, map existing processes and suggest improvements to increase organizational efficiency. Build better workflows: Help establish internal processes, documentation and control mechanisms to improve consistency and visibility. Take ownership: Drive assigned tasks and initiatives from identification through reso",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
   },
   {
-   "key": "aj8962119",
-   "site": "alljobs",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8962119",
-   "listTitle": "סטודנט/ית למחלקת התפי",
-   "query": "סטודנט ניהול מוצר",
+   "key": "li4505071316",
+   "site": "linkedin",
+   "listTitle": "Junior Marketing Project Manager",
+   "query": "product student",
+   "url": "https://www.linkedin.com/jobs/view/4505071316/",
    "people": [
     "lior"
    ],
    "ok": true,
    "status": 200,
-   "pageTitle": "דרושים סטודנט/ית למחלקת התפי בנשר | AllJobs | משרה 8962119",
-   "text": "דרושים סטודנט/ית למחלקת התפי בנשר | AllJobs | משרה 8962119 דרושים » ייצור ותעשייה » סטודנט/ית למחלקת התפי משרות על המפה בדיקת קורות חיים הפוך ללקוח VIP כדי לצפות במשרות בקליק, העלה קובץ קורות חיים: הכנס שם לקובץ קורות חיים המשך רגע, משהו חסר! נשאר לך להשלים רק עוד פרט אחד: איפה אתה גר: שירות זה פתוח ללקוחות בלבד במה היית רוצה לעבוד? איפה היית רוצה לעבוד? דרושים סטודנטים מנהל תפ\"י כל החברות דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה לפני 1 שעות סטודנט/ית למחלקת התפי חברה חסויה מיקום המשרה: נשר סוג משרה: משרה מלאה דרוש/ה סטודנט/ית למחלקת התפי. תיאור המשרה: תמיכה בתהליכי תכנון, בקרה וניתוח נתונים במחלקת תפי, כולל מעקב אחר התכנסות חומרי גלם לייצור גורם מקשר בין ממשקים שונים במפעל, כגון ייצור ומשלוחים תחזוקה, בקרה וטיוב נתונים במערכת Priority השתלבות בפעילות השוטפת של צוות התפי ובפרויקטים לשיפור תהליכים ואיכות הנתונים, כגון עיתוד מלאי, ניתוח נתונים ובקרת תהליכים, בהתאם לקצב ההתקדמות וההכשרה. דרישות: סטודנט/ית לתעשייה וניהול או תחום רלוונטי אחר שליטה גבוהה מאוד ב-Excel, כולל נוסחאות וניתוח נתונים - חובה היכרות עם מערכת Priority ERP - יתרון ניסיון קודם בעבודה עם נתונים / דוחות / אקסל מורכב - יתרון המשרה מיועדת לנשים ולגברים כאחד. הסתר הגשת מועמדות הגש מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8962119 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה שלח משרה למייל דיווח על תוכן לא הולם או מפלה משרות דומות שיכולות לעניין אותך דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה משרה בלעדית 2 ימים איש תפי ומנתח /ת נתונים לחברה בקריות חברה חסויה מיקום המשרה: מספר מקומות יקנעם עילית נשר חיפה קרית ים עכו סוג משרה: משרה מלאה לחברה מובילה דרוש/ה איש תפי ומנתח/ת נתונים לתפקיד הכולל תכנון ובקרה של תהליכי הייצור וניתוח נתונים. התפקיד כולל: בניית תוכניות עבודה וייצור ומעקב אחר ביצוען בפועל. תכנון ותזמון ייצור בהתאם לדרישות הלקוחות ויכולת הייצור. עבודה שוטפת עם מערכת ERP. מעקב אחר הזמנות, לוחות זמנים וזמני אספקה. ניתוח נתונים, הפקת דוחות ומדדים וזיהוי פערים. עבודה מול ממשקים פנים-ארגוניים: ייצור, רכש, איכות, מחסן ועוד. משרה מלאה חדר אוכל תנאים מעולים דרישות: דרישות: ניסיון בתפקיד תפי / תכנון ובקרה - יתרון. ניסיון בעבודה עם מערכת ERP - חובה. שליטה טובה ב-Excel ויכולת ניתוח נתונים - חובה. יכולת עבודה מול ממשקים מרובים, סדר ויכולת ירידה לפרטים. הבנה של דרישות לקוח ויכולת לתרגמן לתוכנית עבודה. המשרה מיועדת לנשים ולגברים כאחד. עוד ... הגשת מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8879968 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה שלח משרה למייל דיווח על תוכן לא הולם או מפלה דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה חברת השמה / כח אדם 2 ימים איש תפ\"י ואדמיניסטרציה ש.כ. מאגרי אנוש בע\"מ- חיפה מיקום המשרה: נשר סוג משרה",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
+   "pageTitle": "",
+   "text": "Junior Marketing Project Manager Gofmans' Smart Marketing Ramat Gan לפני ‏7‏ ‏שעות‏ 160 מועמדים ראה מי Gofmans' Smart Marketing שכר עבור תַפְקִיד זה הגשת מועמדות שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Who We Are Gofman’s Smart Marketing builds AI-powered Marketing Machines - integrated growth systems that connect business strategy, data, technology, and performance into one measurable engine. We don’t just run campaigns. We design marketing infrastructures. Our work sits at the intersection of business logic, IT systems, analytics, automation, CRM, creative, and media - creating scalable growth for leading companies across real estate, infrastructure, finance, health, and B2B sectors. The Role We are looking for a sharp, business-oriented Junior Marketing Project Manager with 0–2 years of experience who wants to grow inside a high-performance, system-driven marketing environment. In this role, you will take end-to-end ownership of client activity - from understanding business objectives and defining priorities to coordinating execution, analyzing results, and ensuring that every part of the marketing operation moves forward effectively. You will serve as a central point of contact for clients, manage ongoing relationships with decision-makers, lead meetings, present insights, align expectations, and translate business needs into clear plans for the internal teams. This role is not limited to managing tasks or individual campaigns. You will oversee the full client process, connect between strategy, performance, CRM, automation, creative, content, and technology, and ensure that all activities support the client’s broader business objectives. What You’ll Do • Manage client relationships end-to-end and serve as the primary point of contact for ongoing activity • Lead client meetings, present reports and insights, align expectations, and manage strategic discussions • Develop a deep understanding of each client’s business model, objectives, challenges, and growth priorities • Translate business objectives into structured marketing plans, priorities, and actionable workstreams • Manage projects from initial planning through execution, optimization, reporting, and follow-up • Coordinate the work of developers, designers, analysts, media teams, and content teams • Monitor performance data, identify business opportunities, and communicate clear recommendations to clients • Manage timelines, deliverables, approvals, budgets, and dependencies acro",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4496474508",
+   "site": "linkedin",
+   "listTitle": "Internship Software Engineer",
+   "query": "product student",
+   "url": "https://www.linkedin.com/jobs/view/4496474508/",
+   "people": [
+    "lior"
+   ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "",
+   "text": "Internship Software Engineer Elbit Systems Israel Netanya לפני ‏5‏ ‏שעות‏ 155 מועמדים ראה מי Elbit Systems Israel שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Internship Software Engineer‏ ב ‏Elbit Systems Israel‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. We are looking for For the Land & IMI division site in Netanya, we are looking for a Presales Specialist to join a dynamic and multidisciplinary team leading advanced technological solutions in the defense industry. In this role, you will work closely with senior customers worldwide, take part in strategic marketing activities, and contribute directly to the promotion of innovative operational systems. If presenting complex technologies, leading end-to-end processes, and working in an international environment speak to you – your place is with us In this role you will Present advanced company solutions and systems to senior customers in Israel and abroad Lead complex system demonstrations and field presentations for international customers Represent the division at international defense exhibitions and marketing events Identify customer needs and design tailored technological demonstration solutions Promote division systems and technological capabilities to strategic customers Participate in major marketing and business development activities Work in a matrix and multidisciplinary environment with multiple organizational interfaces Manage complex presales processes from planning through execution Requirements Academic degree in a relevant field, Engineering - Advantage Experience in presenting technological products or systems to customers Strong technical orientation and ability to understand complex systems Experience leading end-to-end processes in a multidisciplinary environment High level English proficiency, additional languages - Advantage Military background in land warfare systems and/or C4I systems - Advantage Familiarity with computer systems and technological environments - Advantage Willingness for intensive international travel and field activity Strong interpersonal communication skills and ability to work independently and as part of a team *Only relevant applications ",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4506659785",
+   "site": "linkedin",
+   "listTitle": "סטודנט/ית לשיווק עבור החטיבה הקולנרית של אסם נסטלה",
+   "query": "product student",
+   "url": "https://www.linkedin.com/jobs/view/4506659785/",
+   "people": [
+    "lior"
+   ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "",
+   "text": "סטודנט/ית לשיווק עבור החטיבה הקולנרית של אסם נסטלה Nestlé Hevel Modiin Regional Council לפני ‏1‏ ‏יום‏ להיות בין 25 הראשונים מועמדים ראה מי Nestlé שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏סטודנט/ית לשיווק עבור החטיבה הקולנרית של אסם נסטלה‏ ב ‏Nestlé‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. אוהב/ת אוכל, טרנדים ושיווק ? החטיבה הקולינרית של קבוצת אסם Nestlé מחפשת סטודנט/ית לשיווק שרוצה לצבור ניסיון אמיתי ולהיות חלק מהמותגים והמוצרים שנמצאים כמעט בכל בית בישראל. מה מחכה לך אצלנו ? השתלבות בפרויקטים שיווקיים מגוונים תמיכה בהשקות מוצרים וחדשנות ניתוח מגמות שוק, קטגוריות ופעילויות השקה עבודה מול ממשקים רבים בארגון הזדמנות ללמוד מקרוב איך בונים ומפתחים מותגים מובילים מה אנחנו מחפשים ? סטודנט/ית לשיווק / תקשורת / כלכלה / מנהל עסקים (שנה ב' ומעלה) אנגלית ברמה גבוהה חשיבה אנליטית ויכולת עבודה עם נתונים זמינות ל-3–4 ימי עבודה בשבוע נכונות למשרה זמנית למשך שנה מיקום: א.ת. חבל מודיעין (שוהם) נדרשת הגעה עצמאית. Show more Show less רמת ותק ברמה בינונית סוג תעסוקה משרה חלקית תעשיות Food and Beverage Services הפניות מגדילות את סיכוייכם להתראיין פי Nestlé 2 ראה את מי שאתה מכיר",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4496463997",
+   "site": "linkedin",
+   "listTitle": "Materials and Processes Engineering Student",
+   "query": "industrial engineering student",
+   "url": "https://www.linkedin.com/jobs/view/4496463997/",
+   "people": [
+    "lior"
+   ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "",
+   "text": "Materials and Processes Engineering Student Elbit Systems Israel Karmiel לפני ‏6‏ ‏שעות‏ 34 מועמדים ראה מי Elbit Systems Israel שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Materials and Processes Engineering Student‏ ב ‏Elbit Systems Israel‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. We are looking for For our Elbit Cyclone site in Bar-Lev Industrial Zone, we are looking for a Materials and Processes Engineering Student within the Aerospace division. In this role, you will be part of an engineering team working across a wide range of manufacturing processes and advanced materials, gaining hands-on exposure to the defense aerospace industry. If you are a student who wants to learn, grow, and make an impact in a professional and challenging environment – come start your journey with us In this role you will Provide engineering support across various manufacturing processes in the areas of metals, coatings, composite materials, and polymers Monitor and control process parameters and laboratory testing Characterize materials according to customer requirements and implement them in production Write process execution specifications in accordance with aerospace standards and customer specifications Requirements Student pursuing a BSc in Materials Engineering, end of second year or above, preference for third year Academic knowledge of composite materials - advantage Very high-level English proficiency Ability to analyze data with attention to detail, working in accordance with procedures and specifications Strong self-learning ability, teamwork skills, and readiness for intensive and challenging work Only relevant applications will be answered #Karmiel Show more Show less רמת ותק לא ישים סוג תעסוקה תקופת התמחות תעשיות Defense and Space Manufacturing הפניות מגדילות את סיכוייכם להתראיין פי Elbit Systems Israel 2 ראה את מי שאתה מכיר",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4505883129",
+   "site": "linkedin",
+   "listTitle": "Quality Control Engineer- Junior",
+   "query": "industrial engineering student",
+   "url": "https://www.linkedin.com/jobs/view/4505883129/",
+   "people": [
+    "lior"
+   ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "",
+   "text": "Quality Control Engineer- Junior Stratasys Kiryat Gat לפני ‏4‏ ‏שעות‏ להיות בין 25 הראשונים מועמדים ראה מי Stratasys שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Quality Control Engineer- Junior‏ ב ‏Stratasys‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Stratasys is a world leader in 3D printing! Stratasys is leading the global shift to additive manufacturing with innovative 3D printing solutions for industries such as aerospace, automotive, consumer products and healthcare. Through smart and connected 3D printers, polymer materials, a software ecosystem, and parts on demand, Stratasys solutions deliver competitive advantages at every stage in the product value chain. The world’s leading organizations turn to Stratasys to transform product design, bring agility to manufacturing and supply chains, and improve patient care. Stratasys is looking for a Junior Quality Control Engineer to join our Systems Manufacturing Plant. In this role, you will support quality control activities throughout the manufacturing process, ensuring product quality, compliance with quality standards, and continuous improvement. You will work closely with production, engineering, and other cross-functional teams to identify quality issues and support effective solutions. What You'll Do Perform incoming (IQC), in-process, and final quality inspections of components and systems. Identify, document, and manage nonconformities and support MRB processes. Support Quality Management System (QMS) activities, including quality procedures, deviations, and engineering changes (ECO/ECR). Monitor manufacturing and assembly processes to ensure compliance with quality requirements. Conduct routine quality audits on production lines and support corrective actions. Review production documentation and support finished goods release. Collaborate with cross-functional teams to improve product quality and manufacturing processes. What You'll Need B.Sc. in Industrial Engineering and Management. 1 year of experience in quality control, quality engineering, manufacturing, or a related technical field. Familiarity with quality control processes, inspection methods, and manufacturing enviro",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4496759884",
+   "site": "linkedin",
+   "listTitle": "24561 - Junior Logistics Coordinator",
+   "query": "industrial engineering student",
+   "url": "https://www.linkedin.com/jobs/view/4496759884/",
+   "people": [
+    "lior"
+   ],
+   "ok": false,
+   "status": 429,
+   "pageTitle": "",
+   "text": "",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
   },
   {
    "key": "li4496319888",
    "site": "linkedin",
    "listTitle": "24279 - Junior Oracle Logistics Implementation Specialist",
-   "query": "business analyst student",
+   "query": "industrial engineering student",
    "url": "https://www.linkedin.com/jobs/view/4496319888/",
    "people": [
     "lior"
@@ -106,52 +179,37 @@
    "status": 429,
    "pageTitle": "",
    "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
   },
   {
-   "key": "li4505555885",
+   "key": "li4495185708",
    "site": "linkedin",
-   "listTitle": "Junior Product Manager",
-   "query": "business analyst student",
-   "url": "https://www.linkedin.com/jobs/view/4505555885/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4505071316",
-   "site": "linkedin",
-   "listTitle": "Junior Marketing Project Manager",
-   "query": "business analyst student",
-   "url": "https://www.linkedin.com/jobs/view/4505071316/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4496474507",
-   "site": "linkedin",
-   "listTitle": "Student Naval Operational Specialist",
-   "query": "business analyst student",
-   "url": "https://www.linkedin.com/jobs/view/4496474507/",
+   "listTitle": "סטודנט/ית להנדסת אוטומציה",
+   "query": "industrial engineering student",
+   "url": "https://www.linkedin.com/jobs/view/4495185708/",
    "people": [
     "lior"
    ],
    "ok": true,
    "status": 200,
    "pageTitle": "",
-   "text": "Student Naval Operational Specialist Elbit Systems Israel Haifa District, Israel לפני ‏5‏ ‏שעות‏ להיות בין 25 הראשונים מועמדים ראה מי Elbit Systems Israel שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Student Naval Operational Specialist‏ ב ‏Elbit Systems Israel‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה הצטרף או היכנס כדי לשמור משרה זו הצטרף כדי לשמור ‏Student Naval Operational Specialist‏ ב ‏Elbit Systems Israel‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. דווח על עבודה זו Elbit Systems ISTAR & EW – Naval Systems Division in Haifa is looking for a Student Naval Operational Specialist to join our Operational Concept & Solutions team. If you have a strong naval operational background and are looking to leverage your experience in a technological and strategic environment, this is an opportunity to influence the development of advanced naval Command & Control, combat management, and autonomous systems. In this role, you will bring operational knowledge from the maritime domain into the development of future naval solutions, helping shape operational concepts, mission workflows, system behavior, and technical proposals for customers in Israel and worldwide. Responsibilities Support the definition and development of operational concepts (CONOPS), operational workflows, and mission scenarios for advanced naval systems Translate real-world naval operational needs into system requirements, concepts, and capabilities Contribute to the definition of system behavior, operator workflows, and Human-Machine Interfaces (HMI) from an end-user perspective Support the preparation of technical and operational solutions for proposals, tenders, and customer engagements Participate in operational analyses, demonstrations, evaluations, and customer-facing activities Work closely with system engineers, operational experts, multidisciplinary development teams, and customers in Israel and abroad Serve as a key operational focal point, bringing hands-on naval experience into the design and evolution of future naval systems Requirements Student pursuing an academic degree (Bachelor’s or Master’s degree) Availability to work at least 4 days per week Significant operational experience in the naval domain Graduate of the Israeli Navy Officers Course, naval combat vessel service, or equivalent operational maritime background Deep understanding of naval operations, combat systems, mission execution processes, and operational decision-making Ability to translate operational challenges into practical concepts and solutions Excellent English communication skills, both written and spoken Strong analytical thinking, systems perspective, and ability to work in multidisciplinary environments Experience in operational concept development (CONOPS), system definition, user workflows, or technical proposal activities – Advantage *Only relevant applications will be answered #Haifa Show more Show less רמת ותק לא ישים סוג תעסוקה משרה מלאה תעשיות Defense and Space Manufacturing הפניות מגדילות את סיכוייכם להתראיין פי ",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
+   "text": "סטודנט/ית להנדסת אוטומציה PepsiCo Rahat לפני ‏6‏ ‏ימים‏ 63 מועמדים ראה מי PepsiCo שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏סטודנט/ית להנדסת אוטומציה‏ ב ‏PepsiCo‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. תיאור משרה סודהסטרים מגייסת סטודנט/ית להנדסת אוטומציה לעבודה באתר התפעול של החברה בלהבים תיאור התפקיד: איפיון בקרתי של מכונות ותשתיות PLC (תכנות בקרים מתכונתים) בניית מסכים למערכת SCADA עבודה מול ממשקים פנים ארגוניים- מחלקות הנדסה מפעליים. תמיכה בפעילויות היומיומיות. זמינות ל100-120 שעות חודשיות (יומיים-שלושה בשבוע) דרישות דרישות: סטודנטי/ת להנדסת חשמל/מכונות שנת לימודים שלישית והלאה יכולות עבודה עם מחשב ומערכות Ofiice רצון ללמוד ולעבוד עם TIA Portal, WinCC,Cimplicity Responsibilities (English) SodaStream is looking for an Automation Engineering Student to join our Operations site in Lehavim, Israel. Job Description: Define control system requirements for machines and infrastructure. PLC programming (Programmable Logic Controllers). Develop and design screens for SCADA systems. Collaborate with internal stakeholders, including plant engineering departments. Support daily operational activities. Availability for 100–120 hours per month (2–3 days per week). #SodaStream Qualifications (English) Job Requirements: Student pursuing a degree in Electrical or Mechanical Engineering. Currently in the third year of studies or above. Good computer skills and proficiency in Microsoft Office applications. Willingness to learn and work with TIA Portal, WinCC, and Cimplicity. Show more Show less רמת ותק לא ישים סוג תעסוקה משרה מלאה תעשיות Manufacturing ו-Food and Beverage Services הפניות מגדילות את סיכוייכם להתראיין פי PepsiCo 2 ראה את מי שאתה מכיר",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4505885002",
+   "site": "linkedin",
+   "listTitle": "Assembly - Mechanical Student",
+   "query": "industrial engineering student",
+   "url": "https://www.linkedin.com/jobs/view/4505885002/",
+   "people": [
+    "lior"
+   ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "",
+   "text": "Assembly - Mechanical Student OpticSolution Yad Binyamin לפני ‏5‏ ‏שעות‏ להיות בין 25 הראשונים מועמדים ראה מי OpticSolution שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Assembly - Mechanical Student‏ ב ‏OpticSolution‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Location: Yad Binyamin Job Description: Assembling machine sub-assemblies/assemblies in the high-tech industry Working with computer software Teamwork Working in cleanrooms Job Requirements: Student of Mechanical Engineering or Mechatronics – Mandatory Technical experience/knowledge (familiarity with basic hand tools) Good technical English – Advantage Proficiency in working with computers and software relevant to the field Technical aptitude, precision, personal responsibility, teamwork, and strong collaboration skills Key Highlights: Training Period: Requires a 1.5-month training phase during morning shifts, 7:30 AM – 4:30 PM (flexible). Availability for this training period is mandatory. Post-Training Schedule: Evening shifts from 4:00 PM – 11:00 PM or 5:00 PM – 12:00 AM, at least 3 times a week. Show more Show less רמת ותק לא ישים סוג תעסוקה משרה מלאה תעשיות Industrial Machinery Manufacturing הפניות מגדילות את סיכוייכם להתראיין פי OpticSolution 2 ראה את מי שאתה מכיר",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
   },
   {
    "key": "li4504652391",
@@ -162,26 +220,11 @@
    "people": [
     "lior"
    ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4505013662",
-   "site": "linkedin",
-   "listTitle": "Junior Account Operations Manager",
-   "query": "business analyst student",
-   "url": "https://www.linkedin.com/jobs/view/4505013662/",
-   "people": [
-    "lior"
-   ],
    "ok": true,
    "status": 200,
    "pageTitle": "",
-   "text": "Junior Account Operations Manager Skyers Tel Aviv District, Israel לפני ‏8‏ ‏שעות‏ 140 מועמדים ראה מי Skyers שכר עבור תַפְקִיד זה הגשת מועמדות שמירה הצטרף או היכנס כדי לשמור משרה זו הצטרף כדי לשמור ‏Junior Account Operations Manager‏ ב ‏Skyers‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. דווח על עבודה זו הודעה ישירה פוסטר עבודה מ Skyers Shira Korin Shira Korin Partner Operations Coordinator A growing performance marketing and digital media company is looking for a bright, tech-savvy, and highly motivated Partner Operations Coordinator. This is an exciting opportunity to join a dynamic environment in a role that combines technology, business operations, and direct communication with business partners. About the role Manage the end-to-end technical and operational onboarding of new business partners, from deal closure to go-live. Set up, configure, and launch new brands across the company's internal platforms and systems. Maintain ongoing communication with business partners and provide operational support. Collaborate with internal teams to ensure smooth onboarding and successful brand launches. Identify operational and technical issues and proactively drive solutions. Requirements Strong analytical and problem-solving skills. Excellent technical orientation and fast learning abilities. Excellent interpersonal and communication skills. High attention to detail and strong organizational abilities. Ability to multitask and work independently in a fast-paced environment. Proactive approach and a strong sense of ownership. High level of English. Previous experience in Technical Operations, Partner Operations, Customer Success, or the digital marketing industry – an advantage. Bachelor's degree in Industrial Engineering and Management or a related field – an advantage. We're looking for curious, driven individuals who enjoy working with both technology and people and are eager to grow within the digital media industry. Show more Show less רמת ותק ברמת מתחילים סוג תעסוקה משרה מלאה תעשיות Staffing and Recruiting הפניות מגדילות את סיכוייכם להתראיין פי Skyers 2 ראה את מי שאתה מכיר",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
+   "text": "Fraud & Risk Analyst Intern Intuit Petah Tikva לפני ‏6‏ ‏ימים‏ מעל 200 מועמדים ראה מי Intuit שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Fraud & Risk Analyst Intern‏ ב ‏Intuit‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Overview Opportunity to join Intuit's Trust & Safety Policy & Investigation group and help power prosperity of small and medium businesses around the world Get hands-on exposure to both fraud/content policy and fraud investigations across QuickBooks products and flows, working alongside senior analysts in a mission-based, cross-functional team Learn to use advanced analytical and AI tools to help detect, investigate and mitigate fraud and abuse in products with millions of users Responsibilities Support fraud and product abuse investigations: help investigate, analyze and research suspicious activity using data and analytical tools, under the guidance of senior investigators Support policy work: help analyze policy performance, assist in drafting and testing policy/rule changes, and help monitor the impact of existing fraud and content policies Assist with ad-hoc data analysis and reporting to support both the policy and investigation functions Help document findings and investigation/policy methods, and present results to the team Qualifications Currently pursuing a BA/BS in Industrial Engineering, Economics, Accounting, Computer Science or a similar quantitative field Strong analytical skills and interest in data-driven problem solving Basic knowledge of SQL - advantage Familiarity with AI tools, or strong interest in learning to use them for analysis and automation Able to express ideas clearly, both in writing and verbally Curious, detail-oriented, and able to see the bigger picture behind individual cases or data points Proactive, with a \"can do\" approach and ability to work independently once ramped up Team player with strong interpersonal skills, comfortable working across global teams Strong English skills (written and spoken) for day-to-day work with global teams in Israel and the US Intuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligi",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
   },
   {
    "key": "li4498142805",
@@ -192,11 +235,56 @@
    "people": [
     "lior"
    ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "",
+   "text": "Game Economy Analyst SciPlay Tel Aviv-Yafo לפני ‏5‏ ‏ימים‏ מעל 200 מועמדים ראה מי SciPlay שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Game Economy Analyst‏ ב ‏SciPlay‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. SciPlay is a leading developer and publisher of digital games on mobile and web platforms, providing highly entertaining free-to-play games that millions of people play every day for their authenticity, engagement and fun. SciPlay currently offers nine core games, including social casino games Jackpot Party Casino, Gold Fish Casino Slots, Hot Shot Casino and Quick Hit Slots, and casual games MONOPOLY Slots, Bingo Showdown, 88 Fortunes Slots, Backgammon Live and Solitaire Pet Adventure with offices all over the world! Position Summary As a Product Economy Analyst, you will play a key role in designing, analyzing, and optimizing the game’s economy. Combining advanced analytical capabilities, product thinking, and business understanding, you will help build a balanced and sustainable game economy that drives player engagement, retention, and monetization. You will work closely with Product, Monetization, and LiveOps teams, translating complex data and business insights into actionable product and economy decisions. Key Responsibilities Design, balance, and optimize game economy systems, including virtual currencies, resources, rewards, pricing, and progression mechanics. Develop economic models and simulations to forecast the impact of economy changes, new features, and monetization initiatives. Leverage large and complex data sets to identify player behavior patterns, economy trends, opportunities, and potential risks. Use advanced analytics, data mining, BI, and statistical tools, combined with critical and strategic thinking, to drive product growth. Translate business questions and strategic objectives into structured analytical approaches and actionable recommendations. Design and analyze A/B tests to evaluate the impact of product and economy changes on game performance. Continuously monitor product and economy KPIs, including resource flows, inflation, progression, engagement, retention, and monetization. Design and optimize",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4482066043",
+   "site": "linkedin",
+   "listTitle": "Junior account operations specialist",
+   "query": "operations student",
+   "url": "https://www.linkedin.com/jobs/view/4482066043/",
+   "people": [
+    "lior"
+   ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "",
+   "text": "Junior account operations specialist BrandShield Herzliya לפני ‏5‏ ‏ימים‏ מעל 200 מועמדים ראה מי BrandShield שכר עבור תַפְקִיד זה הגשת מועמדות שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. BrandShield is looking for a Junior Account Operations specialist As a Junior Account Operations specialist you will: provide services to protect client intellectual property rights. Develop relationships with platforms, hosts, registrars, and others to improve efficiency in dealing with takedown requests and find new and innovative ways to better protect client interests. Provide statistics and other management information, including material for sales and marketing purpose Requirements: Bachelor’s degree or equivalent qualification in a relevant subject or relevant work experience for the role; High level of English language communication skills, both verbal and written, with the ability to communicate effectively with a range of audiences; Good working knowledge of Microsoft Office products Ability to conduct research online across a wide range of subjects; Ability to deliver reports and presentations to a high standard. Show more Show less רמת ותק ברמת מתחילים סוג תעסוקה משרה מלאה תעשיות Software Development הפניות מגדילות את סיכוייכם להתראיין פי BrandShield 2 ראה את מי שאתה מכיר",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4496475500",
+   "site": "linkedin",
+   "listTitle": "קניין.ית רכש תפעולי - משרת סטודנט.ית",
+   "query": "operations student",
+   "url": "https://www.linkedin.com/jobs/view/4496475500/",
+   "people": [
+    "lior"
+   ],
    "ok": false,
    "status": 429,
    "pageTitle": "",
    "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+  },
+  {
+   "key": "li4504744060",
+   "site": "linkedin",
+   "listTitle": "NOC Operator | Student Position",
+   "query": "operations student",
+   "url": "https://www.linkedin.com/jobs/view/4504744060/",
+   "people": [
+    "lior"
+   ],
+   "ok": false,
+   "status": 429,
+   "pageTitle": "",
+   "text": "",
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
   },
   {
    "key": "li4506179011",
@@ -211,654 +299,7 @@
    "status": 429,
    "pageTitle": "",
    "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4505912542",
-   "site": "linkedin",
-   "listTitle": "Junior Software Engineer - AI-Driven Development Career Path (Haifa)",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4505912542/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504648711",
-   "site": "linkedin",
-   "listTitle": "AI Science Intern",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4504648711/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4496469641",
-   "site": "linkedin",
-   "listTitle": "AI and Signal Processing Research- Student Position",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4496469641/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4498230439",
-   "site": "linkedin",
-   "listTitle": "Graduate Recruitment Analyst",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4498230439/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4498953767",
-   "site": "linkedin",
-   "listTitle": "24531 - Junior Deployment Engineer",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4498953767/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4496478348",
-   "site": "linkedin",
-   "listTitle": "System Engineering Student – Algorithms Team",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4496478348/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506342652",
-   "site": "linkedin",
-   "listTitle": "Application Engineering Internship",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4506342652/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4507021358",
-   "site": "linkedin",
-   "listTitle": "Junior QA #7529",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4507021358/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "Junior QA #7529 Tesnet Group Ltd Tel Aviv District, Israel לפני ‏6‏ ‏שעות‏ 199 מועמדים ראה מי Tesnet Group Ltd שכר עבור תַפְקִיד זה הגשת מועמדות שמירה הצטרף או היכנס כדי לשמור משרה זו הצטרף כדי לשמור ‏Junior QA #7529‏ ב ‏Tesnet Group Ltd‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. דווח על עבודה זו דרוש/ה בודק/ת תוכנה מתחיל/ה לצוות Data & AI רוצה לעשות את הצעד הראשון שלך בעולם בדיקות התוכנה ולהיכנס ישר לחזית הטכנולוגיה של הבינה המלאכותית? לצוות דינמי וצומח דרוש/ה בודק/ת תוכנה מתחיל/ה (ללא צורך בניסיון קודם) להשתלבות בפרויקט מרתק וחדשני תיאור התפקיד ותחומי אחריות: תכנון והרצת בדיקות: כתיבה, תכנון והרצה שוטפת של תרחישי בדיקה ידניים באפליקציה ובטלפון – כולל בדיקות פונקציונליות, מקרי קצה ובדיקות רגרסיה בדיקות מערכות AI: בחינת התנהגות של סוכן AI בתרחישי שיחה מגוונים – בדגש על הבנת כוונת לקוח, דיוק התשובות, מעבר בין שלבי הזדהות והשלמת פעולות ניהול ותחקור תקלות: פתיחת באגים ברמה גבוהה הכוללת שחזור מלא, תיעוד מדויק של השיחה, וביצוע תחקור ראשוני באמצעות לוגים וממשקי מערכת עבודה בצוות: ממשק עבודה צמוד ושוטף מול מפתחים, מאפיינים ומנהלי מוצר בסביבת פיתוח מהירה ודינמית דרישות התפקיד: רקע מלימודים בתחום בדיקות התוכנה יכולת עבודה עצמאית לצד עבודת צוות מצוינת ירידה לפרטים הקטנים, סדר וארגון ויכולת לנסח תקלות מורכבות בצורה ברורה ומשוחזרת תקשורת בין-אישית גבוהה, פרואקטיביות ויכולת התמודדות טובה עם ריבוי משימות ושינויים תכופים נכונות לעבודה גם בשעות הערב לפי תורנות Show more Show less רמת ותק ברמת מתחילים סוג תעסוקה משרה מלאה תעשיות Software Development הפניות מגדילות את סיכוייכם להתראיין פי Tesnet Group Ltd 2 ראה את מי שאתה מכיר",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4486694212",
-   "site": "linkedin",
-   "listTitle": "Junior Full Stack Engineer",
-   "query": "AI student",
-   "url": "https://www.linkedin.com/jobs/view/4486694212/",
-   "people": [
-    "lior",
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4496475516",
-   "site": "linkedin",
-   "listTitle": "Control and Servo Student Engineer",
-   "query": "סטודנט תעשייה וניהול",
-   "url": "https://www.linkedin.com/jobs/view/4496475516/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504735440",
-   "site": "linkedin",
-   "listTitle": "Student Software Engineer - C2 Systems",
-   "query": "סטודנט תעשייה וניהול",
-   "url": "https://www.linkedin.com/jobs/view/4504735440/",
-   "people": [
-    "lior",
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506644563",
-   "site": "linkedin",
-   "listTitle": "Talent Acquisition Coordinator",
-   "query": "סטודנט תעשייה וניהול",
-   "url": "https://www.linkedin.com/jobs/view/4506644563/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504744060",
-   "site": "linkedin",
-   "listTitle": "NOC Operator | Student Position",
-   "query": "סטודנט תעשייה וניהול",
-   "url": "https://www.linkedin.com/jobs/view/4504744060/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4503599107",
-   "site": "linkedin",
-   "listTitle": "Junior Technical Recruiter | No Recruitment Experience Required",
-   "query": "סטודנט תעשייה וניהול",
-   "url": "https://www.linkedin.com/jobs/view/4503599107/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4505934817",
-   "site": "linkedin",
-   "listTitle": "Product Graphic Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4505934817/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504731325",
-   "site": "linkedin",
-   "listTitle": "Product Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4504731325/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4480705504",
-   "site": "linkedin",
-   "listTitle": "Product Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4480705504/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4492353449",
-   "site": "linkedin",
-   "listTitle": "Product Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4492353449/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4502639149",
-   "site": "linkedin",
-   "listTitle": "AI Creative Designer -Product Design Studio",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4502639149/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506166980",
-   "site": "linkedin",
-   "listTitle": "User Experience Designer - 26483",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4506166980/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504214340",
-   "site": "linkedin",
-   "listTitle": "Senior Product Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4504214340/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506646235",
-   "site": "linkedin",
-   "listTitle": "Product Designer (UX/UI)",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4506646235/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4490884711",
-   "site": "linkedin",
-   "listTitle": "Product Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4490884711/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504221070",
-   "site": "linkedin",
-   "listTitle": "Brand &amp; Marketing Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4504221070/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4488325008",
-   "site": "linkedin",
-   "listTitle": "Product Designer - Figma Weave (Tel Aviv, Israel)",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4488325008/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504987802",
-   "site": "linkedin",
-   "listTitle": "Senior Product Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4504987802/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4505083138",
-   "site": "linkedin",
-   "listTitle": "Junior Full Stack Developer (.NET &amp; React)",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4505083138/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4507020527",
-   "site": "linkedin",
-   "listTitle": "AI Creative Designer",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4507020527/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506641725",
-   "site": "linkedin",
-   "listTitle": "UX/UI &amp; Product Design Lead",
-   "query": "UX UI designer student",
-   "url": "https://www.linkedin.com/jobs/view/4506641725/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4505565644",
-   "site": "linkedin",
-   "listTitle": "Graphic Designer",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4505565644/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506802134",
-   "site": "linkedin",
-   "listTitle": "סטודנט.ית לתקשורת שיווקית (מרקום)",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4506802134/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4496479297",
-   "site": "linkedin",
-   "listTitle": "סטודנט.ית למנהל עסקים / שיווק",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4496479297/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506144857",
-   "site": "linkedin",
-   "listTitle": "Brand Designer",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4506144857/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504729511",
-   "site": "linkedin",
-   "listTitle": "Junior Media Planner",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4504729511/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504794679",
-   "site": "linkedin",
-   "listTitle": "Senior Graphic Designer",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4504794679/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506638531",
-   "site": "linkedin",
-   "listTitle": "Motion Designer",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4506638531/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4488858988",
-   "site": "linkedin",
-   "listTitle": "Senior Marketing Designer",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4488858988/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4505021258",
-   "site": "linkedin",
-   "listTitle": "Exhibition Designer",
-   "query": "graphic designer student",
-   "url": "https://www.linkedin.com/jobs/view/4505021258/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4489392283",
-   "site": "linkedin",
-   "listTitle": "Physical Design Intern",
-   "query": "product designer intern",
-   "url": "https://www.linkedin.com/jobs/view/4489392283/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4506352796",
-   "site": "linkedin",
-   "listTitle": "Associate Software Development Engineer Intern",
-   "query": "product designer intern",
-   "url": "https://www.linkedin.com/jobs/view/4506352796/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4504723968",
-   "site": "linkedin",
-   "listTitle": "Mechanical Engineer- Student Position",
-   "query": "product designer intern",
-   "url": "https://www.linkedin.com/jobs/view/4504723968/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4493635005",
-   "site": "linkedin",
-   "listTitle": "Senior Brand &amp; Motion Designer",
-   "query": "motion designer",
-   "url": "https://www.linkedin.com/jobs/view/4493635005/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
-  },
-  {
-   "key": "li4474548079",
-   "site": "linkedin",
-   "listTitle": "Design Lead, Social (Remote)",
-   "query": "motion designer",
-   "url": "https://www.linkedin.com/jobs/view/4474548079/",
-   "people": [
-    "neta"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:43:13.350114+00:00"
+   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
   }
  ]
 }
