@@ -1,8 +1,10 @@
 """Daily job-board scraper for the job scanner.
 
-Runs on GitHub Actions (open internet), reads the search pages of AllJobs and
-Drushim (JobMaster hides results from datacenter IPs, so it stays in the Chrome scan), opens every new listing and stores its text in
-data/latest.json. The Claude scan task reads that file and does the matching.
+Runs on GitHub Actions (open internet). Reads the search pages of the sites
+listed per person in queries.json (AllJobs, Drushim, LinkedIn guest search;
+JobMaster hides results from datacenter IPs, so it belongs in the browser scan),
+opens every new listing and stores its text in data/latest.json.
+The scheduled Claude task reads that file and does the matching.
 No personal data is stored here: only public job ads and the search terms.
 """
 import json
@@ -51,6 +53,33 @@ SITES = {
 }
 
 
+LI_BASE = "https://www.linkedin.com/jobs-guest/jobs/api"
+LI_LOCATION = CONFIG.get("settings", {}).get("linkedinLocation", "Israel")
+
+
+def search_linkedin(query, log):
+    """LinkedIn guest search (no login). Slow on purpose: it returns 429 when hurried."""
+    found = {}
+    for start in (0, 10):
+        r = get(f"{LI_BASE}/seeMoreJobPostings/search?keywords={quote(query)}&location={quote(LI_LOCATION)}&f_TPR=r604800&start={start}")
+        if r is None or r.status_code != 200:
+            log.append(f"linkedin '{query}' start {start}: {getattr(r, 'status_code', 'no response')}")
+            break
+        for chunk in r.text.split("<li")[1:]:
+            m = re.search(r"jobPosting:(\d+)", chunk)
+            t = re.search(r"<h3[^>]*>([\s\S]*?)</h3>", chunk)
+            if not m or not t:
+                continue
+            key = "li" + m.group(1)
+            title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t.group(1))).strip()
+            found.setdefault(key, {"key": key, "site": "linkedin", "listTitle": title[:200], "query": query,
+                                   "url": f"https://www.linkedin.com/jobs/view/{m.group(1)}/",
+                                   "fetchUrl": f"{LI_BASE}/jobPosting/{m.group(1)}"})
+        time.sleep(random.uniform(4.0, 7.0))
+    log.append(f"linkedin '{query}': {len(found)} results")
+    return list(found.values())
+
+
 def get(url):
     for attempt in range(2):
         try:
@@ -85,6 +114,8 @@ def warm_up(site):
 
 
 def search_site(site, query, log):
+    if site == "linkedin":
+        return search_linkedin(query, log)
     cfg = SITES[site]
     warm_up(site)
     url = cfg["search"](query)
@@ -134,12 +165,12 @@ def main():
                         entry["people"].append(person)
                 time.sleep(random.uniform(1.0, 2.0))
 
-    relevant = re.compile(CONFIG["titleFilter"], re.I)
+    relevant = re.compile(CONFIG.get("titleFilter") or ".", re.I)
     new = [c for k, c in candidates.items() if k not in seen and (not c["listTitle"] or relevant.search(c["listTitle"]))]
     log.append(f"after title filter: {len(new)} new of {len(candidates)}")
     jobs = []
     for c in new[:MAX_JOB_PAGES]:
-        r = get(c["url"])
+        r = get(c.pop("fetchUrl", None) or c["url"])
         if r is None:
             c.update(ok=False, status=None)
         else:
@@ -147,8 +178,10 @@ def main():
             c.update(ok=r.status_code == 200, status=r.status_code, pageTitle=title[:200], text=text[:TEXT_LIMIT])
         c["fetchedAt"] = now.isoformat()
         jobs.append(c)
+        if c["site"] == "linkedin" and c.get("status") in (429, None):
+            continue  # rate-limited: leave it unseen so the next run retries it
         seen[c["key"]] = now.isoformat()
-        time.sleep(random.uniform(0.8, 1.6))
+        time.sleep(random.uniform(4.0, 7.0) if c["site"] == "linkedin" else random.uniform(0.8, 1.6))
 
     out = {
         "generatedAt": now.isoformat(),

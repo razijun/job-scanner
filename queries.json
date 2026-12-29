@@ -30,6 +30,14 @@
         "Sales Operations student",
         "Product Marketing student",
         "BizOps student"
+      ],
+      "linkedin": [
+        "product student",
+        "industrial engineering student",
+        "business analyst student",
+        "operations student",
+        "AI student",
+        "סטודנט תעשייה וניהול"
       ]
     },
     "neta": {
@@ -52,8 +60,17 @@
         "מעצב UX UI",
         "סטודנט עיצוב גרפי",
         "מעצב תלת מימד"
+      ],
+      "linkedin": [
+        "UX UI designer student",
+        "graphic designer student",
+        "product designer intern",
+        "motion designer"
       ]
     }
   },
-  "titleFilter": "סטודנט|סטודנטית|student|intern|התמחות|משרה חלקית|חלקית|part.?time|ג'וניור|ג׳וניור|junior|מעצב|מעצבת|design|UX|UI|תלת|3D|מושן|motion|אנימטור|אנימציה|animat|Unity|game|משחק"
+  "titleFilter": "סטודנט|סטודנטית|student|intern|התמחות|משרה חלקית|חלקית|part.?time|ג'וניור|ג׳וניור|junior|מעצב|מעצבת|design|UX|UI|תלת|3D|מושן|motion|אנימטור|אנימציה|animat|Unity|game|משחק",
+  "settings": {
+    "linkedinLocation": "Israel"
+  }
 }
