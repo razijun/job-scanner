@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T15:49:20.455647+00:00",
- "searchResults": 712,
- "newJobs": 16,
+ "generatedAt": "2026-12-30T11:30:21.089509+00:00",
+ "searchResults": 668,
+ "newJobs": 8,
  "skippedOverLimit": 0,
  "log": [
   "alljobs 'סטודנט ניהול מוצר': 30 results",
@@ -22,7 +22,7 @@
   "alljobs 'Product Marketing student': 30 results",
   "alljobs 'BizOps student': 23 results",
   "drushim 'סטודנט ניהול מוצר': 25 results",
-  "drushim 'סטודנט תעשייה וניהול': 11 results",
+  "drushim 'סטודנט תעשייה וניהול': 12 results",
   "drushim 'סטודנט ארגון ושיטות': 25 results",
   "drushim 'סטודנט מערכות מידע': 25 results",
   "drushim 'GTM student': 25 results",
@@ -30,10 +30,13 @@
   "drushim 'Sales Operations student': 25 results",
   "drushim 'Product Marketing student': 25 results",
   "drushim 'BizOps student': 25 results",
-  "linkedin 'product student': 20 results",
+  "linkedin 'product student' start 0: 429",
+  "linkedin 'product student': 0 results",
   "linkedin 'industrial engineering student': 20 results",
-  "linkedin 'business analyst student': 20 results",
-  "linkedin 'operations student': 20 results",
+  "linkedin 'business analyst student' start 0: 429",
+  "linkedin 'business analyst student': 0 results",
+  "linkedin 'operations student' start 0: 429",
+  "linkedin 'operations student': 0 results",
   "linkedin 'AI student': 20 results",
   "linkedin 'סטודנט תעשייה וניהול' start 0: 429",
   "linkedin 'סטודנט תעשייה וניהול': 0 results",
@@ -46,110 +49,67 @@
   "alljobs 'מעצב מוצר': 30 results",
   "alljobs 'מעצב תלת מימד': 30 results",
   "alljobs 'מעצב מושן': 30 results",
-  "alljobs 'אנימטור': 7 results",
+  "alljobs 'אנימטור': 6 results",
   "alljobs 'מעצב משחקים': 30 results",
   "alljobs 'Unity': 18 results",
   "drushim 'סטודנט UX': 1 results",
   "drushim 'מעצב UX UI': 6 results",
   "drushim 'סטודנט עיצוב גרפי': 0 results",
-  "drushim 'מעצב תלת מימד': 5 results",
-  "linkedin 'UX UI designer student': 20 results",
-  "linkedin 'graphic designer student': 20 results",
+  "drushim 'מעצב תלת מימד': 6 results",
+  "linkedin 'UX UI designer student' start 10: 429",
+  "linkedin 'UX UI designer student': 10 results",
+  "linkedin 'graphic designer student' start 10: 429",
+  "linkedin 'graphic designer student': 10 results",
   "linkedin 'product designer intern': 3 results",
   "linkedin 'motion designer': 20 results",
-  "after title filter: 56 new of 712",
-  "linkedin pages opened: 16 (stopped after repeated 429)"
+  "after title filter: 43 new of 668",
+  "linkedin pages opened: 3 (stopped after repeated 429)"
  ],
  "jobs": [
   {
-   "key": "li4505555885",
-   "site": "linkedin",
-   "listTitle": "Junior Product Manager",
-   "query": "product student",
-   "url": "https://www.linkedin.com/jobs/view/4505555885/",
+   "key": "aj8960984",
+   "site": "alljobs",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960984",
+   "listTitle": "דרוש /ה סטודנט /ית לשכת הסגל האקדמי",
+   "query": "סטודנט ארגון ושיטות",
    "people": [
     "lior"
    ],
    "ok": true,
    "status": 200,
-   "pageTitle": "",
-   "text": "Junior Product Manager Mize Tel Aviv-Yafo לפני ‏1‏ ‏יום‏ מעל 200 מועמדים ראה מי Mize שכר עבור תַפְקִיד זה הגשת מועמדות שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Mize is a Fintech-travel start-up that uses high-end technology to solve some of the huge challenges of the evolving travel industry and provide real financial value to our network of clients, including more than 200 international clients generating $16 Billion in sales annually. Our headquarters are in Tel Aviv, and we have offices in Argentina, Spain, UK, US, and India. Each member of our team is an all-around player that influences the product from overall experience to development, and you'll be no different. We’re looking for a junior product manager to join our growing Product team at Mize. In this role, you’ll be the go-to person for product-related requests and day-to-day issues coming from across the organization. You’ll work closely with Product Managers, R&D, Customer Success, Finance and other business teams to investigate problems, understand product behavior, and ensure requests are handled efficiently. This is a hands-on, analytical role, ideal for someone at the beginning of their product career who has strong logical thinking, excellent organizational skills and a natural curiosity about how systems work. You'll gain in-depth exposure to a complex B2B product, take ownership of real product challenges, and have the opportunity to grow into independent projects and additional product domains over time. What You'll Do Own incoming product requests: Manage and prioritize product-related tickets and requests from teams across the organization, ensuring clear communication and timely resolution. Investigate product issues: Troubleshoot ongoing product problems, analyze their root causes, and work closely with Product, R&D and QA to drive solutions. Understand product logic: Develop a deep understanding of our product flows, configurations, data and the business logic behind them. Bridge business and technology: Translate business needs and operational challenges into clear product requirements and actionable insights. Improve internal processes: Identify workflow gaps, map existing processes and suggest improvements to increase organizational efficiency. Build better workflows: Help establish internal processes, documentation and control mechanisms to improve consistency and visibility. Take ownership: Drive assigned tasks and initiatives from identification through reso",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+   "pageTitle": "דרושים דרוש /ה סטודנט /ית לשכת הסגל האקדמי בחיפה | AllJobs | משרה 8960984",
+   "text": "דרושים דרוש /ה סטודנט /ית לשכת הסגל האקדמי בחיפה | AllJobs | משרה 8960984 דרושים » סטודנטים » דרוש /ה סטודנט /ית לשכת הסגל האקדמי משרות על המפה בדיקת קורות חיים הפוך ללקוח VIP כדי לצפות במשרות בקליק, העלה קובץ קורות חיים: הכנס שם לקובץ קורות חיים המשך רגע, משהו חסר! נשאר לך להשלים רק עוד פרט אחד: איפה אתה גר: שירות זה פתוח ללקוחות בלבד במה היית רוצה לעבוד? איפה היית רוצה לעבוד? דרושים סטודנטים עבודה משרדית - מתאים גם לסטודנטים כל החברות דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה לפני 19 שעות דרוש /ה סטודנט /ית לשכת הסגל האקדמי חברה חסויה מיקום המשרה: חיפה סוג משרה: משרה חלקית ו מתאים גם לסטודנטים עבודה אדמיניסטרטיבית הכוללת: הכנת אישורים ומכתבים תיעוד מידע ומסמכים במערכת ממוחשבת הפקת דוחות דרישות: יתרת לימודים של שנה לפחות - חובה שליטה בסביבת אופיס ניסיון במערכת הסאפ - יתרון יכולת עבודה בצוות דיוק ותשומת לב לפרטים 30-40 שעות בחודש. כפעמיים בשבוע, גמיש המשרה מיועדת לנשים ולגברים כאחד. הסתר הגשת מועמדות הגש מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8960984 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה שלח משרה למייל דיווח על תוכן לא הולם או מפלה משרות דומות שיכולות לעניין אותך דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה חברת השמה / כח אדם לפני 2 שעות למשרד עורכי דין מוביל בחיפה דרוש /ה עוזר /ת משפטי /ת מחשבות SmartJOB מיקום המשרה: מספר מקומות חדרה עתלית קרית אתא חיפה קרית ביאליק סוג משרה: מספר סוגים משרה מלאה מתאים גם לסטודנטים אקדמאים ללא ניסיון ללא ניסיון הזדמנות להשתלב בתפקיד משמעותי במחלקת הבנקאות של משרד מוביל, בעבודה שוטפת לצד צוות עורכי הדין ובסביבה מקצועית ודינמית. תיאור התפקיד: - עבודה שוטפת בצמוד לצוות עורכי הדין במחלקת הבנקאות. - הכנת מסמכים משפטיים ומסמכים נלווים, לרבות מסמכי שעבוד על נכסי מקרקעין, כגון שטרי משכון ושטרי משכנתה. - ביצוע עבודות בק-אופיס שונות. - קיום קשר שוטף ומתן מענה לגורמים שונים בבנק. - השתתפות במפגשי החתמות של בעלי דירות במסגרת עסקאות תמ\"א, לרוב מחוץ למשרד. דרישות: - יכולת התמודדות עם ריבוי משימות ועבודה בלוחות זמנים צפופים. - אחריות אישית, מסירות ומחויבות לתפקיד. - יכולת למידה עצמית של נושאים חדשים. - יחסי אנוש טובים ויכולת עבודה עצמאית לצד עבודה בצוות. - סדר, ארגון, דיוק ויסודיות, לצד תשומת לב גבוהה לפרטים. - היכרות טובה עם תוכנות Office ומיומנות גבוהה בעבודה עם מערכות מחשב. המשרה מיועדת לנשים ולגברים כאחד. לעוד משרות ומידע על מחשבות SmartJOB > עוד ... הגשת מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8945280 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה משרות חברה שלח משרה למייל דיווח על תוכן לא הולם או מפלה דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה חברת השמה / כח אדם משרה בלעדית 1 ימים ב-2027 עובדים פחות ומרוויחים יותר! ממוצע 50 לשעה ומענק 7,000 בחברת ",
+   "fetchedAt": "2026-12-30T11:30:21.089509+00:00"
   },
   {
-   "key": "li4505071316",
-   "site": "linkedin",
-   "listTitle": "Junior Marketing Project Manager",
-   "query": "product student",
-   "url": "https://www.linkedin.com/jobs/view/4505071316/",
+   "key": "aj8963279",
+   "site": "alljobs",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8963279",
+   "listTitle": "רכז /ת אדמיניסטרציה ותפעול | משרת חלקית",
+   "query": "סטודנט תעשייה וניהול",
    "people": [
     "lior"
    ],
    "ok": true,
    "status": 200,
-   "pageTitle": "",
-   "text": "Junior Marketing Project Manager Gofmans' Smart Marketing Ramat Gan לפני ‏7‏ ‏שעות‏ 160 מועמדים ראה מי Gofmans' Smart Marketing שכר עבור תַפְקִיד זה הגשת מועמדות שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Who We Are Gofman’s Smart Marketing builds AI-powered Marketing Machines - integrated growth systems that connect business strategy, data, technology, and performance into one measurable engine. We don’t just run campaigns. We design marketing infrastructures. Our work sits at the intersection of business logic, IT systems, analytics, automation, CRM, creative, and media - creating scalable growth for leading companies across real estate, infrastructure, finance, health, and B2B sectors. The Role We are looking for a sharp, business-oriented Junior Marketing Project Manager with 0–2 years of experience who wants to grow inside a high-performance, system-driven marketing environment. In this role, you will take end-to-end ownership of client activity - from understanding business objectives and defining priorities to coordinating execution, analyzing results, and ensuring that every part of the marketing operation moves forward effectively. You will serve as a central point of contact for clients, manage ongoing relationships with decision-makers, lead meetings, present insights, align expectations, and translate business needs into clear plans for the internal teams. This role is not limited to managing tasks or individual campaigns. You will oversee the full client process, connect between strategy, performance, CRM, automation, creative, content, and technology, and ensure that all activities support the client’s broader business objectives. What You’ll Do • Manage client relationships end-to-end and serve as the primary point of contact for ongoing activity • Lead client meetings, present reports and insights, align expectations, and manage strategic discussions • Develop a deep understanding of each client’s business model, objectives, challenges, and growth priorities • Translate business objectives into structured marketing plans, priorities, and actionable workstreams • Manage projects from initial planning through execution, optimization, reporting, and follow-up • Coordinate the work of developers, designers, analysts, media teams, and content teams • Monitor performance data, identify business opportunities, and communicate clear recommendations to clients • Manage timelines, deliverables, approvals, budgets, and dependencies acro",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+   "pageTitle": "דרושים רכז /ת אדמיניסטרציה ותפעול - משרת חלקית ברמת השרון | AllJobs | משרה 8963279",
+   "text": "דרושים רכז /ת אדמיניסטרציה ותפעול - משרת חלקית ברמת השרון | AllJobs | משרה 8963279 דרושים » אדמיניסטרציה » רכז /ת אדמיניסטרציה ותפעול - משרת חלקית משרות על המפה בדיקת קורות חיים הפוך ללקוח VIP כדי לצפות במשרות בקליק, העלה קובץ קורות חיים: הכנס שם לקובץ קורות חיים המשך רגע, משהו חסר! נשאר לך להשלים רק עוד פרט אחד: איפה אתה גר: שירות זה פתוח ללקוחות בלבד במה היית רוצה לעבוד? איפה היית רוצה לעבוד? דרושים רכש ולוגיסטיקה סטודנטים - תעשייה וניהול כל החברות דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה חברת השמה / כח אדם משרה בלעדית לפני 45 דקות רכז /ת אדמיניסטרציה ותפעול | משרת חלקית אקסטרס פתרונות השמה מיקום המשרה: מספר מקומות רמת השרון הרצליה תל אביב יפו בני ברק פתח תקווה סוג משרה: מספר סוגים משרה חלקית מתאים גם להורים / שעות גמישות עבודות ללא קורות חיים אדמיניסטרציה, תיאומים והפקות הם עולם התוכן המקצועי שלך? אנחנו מחפשים אותך! לחברה מובילה בתחום יחסי הציבור והתקשורת דרוש/ה רכז/ת אדמיניסטרציה ותפעול מנוסה, לתפקיד מגוון המשלב עבודה מול גורמים עסקיים, אחריות תפעולית וניהול משימות במקביל. זו הזדמנות להביא לידי ביטוי ניסיון מקצועי, עצמאות ויכולת ארגון גבוהה, בסביבת עבודה איכותית ונעימה ועם שעות עבודה נוחות! מה כולל התפקיד? ניהול יומנים ותיאום פגישות, התנהלות מול לקוחות עסקיים וגורמים בכירים, תיאום ספקים וליווי הפקות ואירועי חברה. בנוסף, אחריות על אירוח, נראות המשרד והתפעול היומיומי, תוך ניהול מספר משימות במקביל והקפדה על הפרטים הקטנים. פרטים חשובים: מיקום: רמת החייל, תל אביב. ימים א-ה, שעות: 09:00-15:00. שכר: 60 ש\"ח לשעה + נסיעות לפי חוק. דרישות: מה אנחנו מחפשים? - ניסיון קודם באדמיניסטרציה, תיאומים עסקיים או הפקות - חובה. - הבנה עסקית וניסיון בהתנהלות מול לקוחות עסקיים ובכירים. - יכולת ארגון גבוהה, ניהול מספר משימות במקביל ודיוק בפרטים. - שליטה טובה ביישומי Office ואוריינטציה טכנולוגית. - אנגלית ברמת קריאה וכתיבה. - יחסי אנוש מצוינים, ייצוגיות, יוזמה ועצמאות. - היכרות עם כלי AI - יתרון. אם יש לך ניסיון משמעותי באדמיניסטרציה ותפעול, יכולת להחזיק כמה משימות במקביל ועין חדה לפרטים הקטנים - נשמח להכיר! השאירו פרטים ונחזור אליכם בהקדם! המשרה מיועדת לנשים ולגברים כאחד. לעוד משרות ומידע על אקסטרס פתרונות השמה > הסתר הגשת מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8963279 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה משרות חברה שלח משרה למייל דיווח על תוכן לא הולם או מפלה משרות דומות שיכולות לעניין אותך דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה משרה בלעדית לפני 1 שעות דרוש /ה מזכיר /ה לחברת הנדסה גדולה בהרצליה! אולי המקום שלך איתנו:) גלבוע מהנדסים יועצים מיקום המשרה: מספר מקומות הוד השרון הרצליה כפר סבא רעננה נתניה סוג משרה: משרה מלאה ועבודות ללא קורות חיים אוהב/ת אנשים, סדר וארגון, ויש לך ראש גדול ויכולת לגרום לדברים לקרות? אנחנו מחפשים אותך! גלבוע מהנדסים, חברת הנדסה ותיקה ומובילה בתחום תכנון, ייעוץ ותשתיות, מחפשת מזכיר/ה ואחראית אדמיניסטרציה לסניף הרצליה. *אופציה למשרה בשעות 09:00-18:00/10:00-19:00/11:00-20:00 זהו תפקיד מגוון שמשלב עבודה עם אנשים, ארגון ותפעול, קשר עם ספקים ותמיכה בצוות ובהנהלה - עם הרבה מקום ליוזמה, אחריות ועצמאות. מה עושים אצלנו? ",
+   "fetchedAt": "2026-12-30T11:30:21.089509+00:00"
   },
   {
-   "key": "li4496474508",
-   "site": "linkedin",
-   "listTitle": "Internship Software Engineer",
-   "query": "product student",
-   "url": "https://www.linkedin.com/jobs/view/4496474508/",
+   "key": "aj8938451",
+   "site": "alljobs",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938451",
+   "listTitle": "משרת סטודנט /ית - רכז /ת מאגרי מידע בתחום דוברות ויחסי ציבור",
+   "query": "משרת סטודנט משרד ממשלתי",
    "people": [
     "lior"
    ],
    "ok": true,
    "status": 200,
-   "pageTitle": "",
-   "text": "Internship Software Engineer Elbit Systems Israel Netanya לפני ‏5‏ ‏שעות‏ 155 מועמדים ראה מי Elbit Systems Israel שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Internship Software Engineer‏ ב ‏Elbit Systems Israel‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. We are looking for For the Land & IMI division site in Netanya, we are looking for a Presales Specialist to join a dynamic and multidisciplinary team leading advanced technological solutions in the defense industry. In this role, you will work closely with senior customers worldwide, take part in strategic marketing activities, and contribute directly to the promotion of innovative operational systems. If presenting complex technologies, leading end-to-end processes, and working in an international environment speak to you – your place is with us In this role you will Present advanced company solutions and systems to senior customers in Israel and abroad Lead complex system demonstrations and field presentations for international customers Represent the division at international defense exhibitions and marketing events Identify customer needs and design tailored technological demonstration solutions Promote division systems and technological capabilities to strategic customers Participate in major marketing and business development activities Work in a matrix and multidisciplinary environment with multiple organizational interfaces Manage complex presales processes from planning through execution Requirements Academic degree in a relevant field, Engineering - Advantage Experience in presenting technological products or systems to customers Strong technical orientation and ability to understand complex systems Experience leading end-to-end processes in a multidisciplinary environment High level English proficiency, additional languages - Advantage Military background in land warfare systems and/or C4I systems - Advantage Familiarity with computer systems and technological environments - Advantage Willingness for intensive international travel and field activity Strong interpersonal communication skills and ability to work independently and as part of a team *Only relevant applications ",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4506659785",
-   "site": "linkedin",
-   "listTitle": "סטודנט/ית לשיווק עבור החטיבה הקולנרית של אסם נסטלה",
-   "query": "product student",
-   "url": "https://www.linkedin.com/jobs/view/4506659785/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "סטודנט/ית לשיווק עבור החטיבה הקולנרית של אסם נסטלה Nestlé Hevel Modiin Regional Council לפני ‏1‏ ‏יום‏ להיות בין 25 הראשונים מועמדים ראה מי Nestlé שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏סטודנט/ית לשיווק עבור החטיבה הקולנרית של אסם נסטלה‏ ב ‏Nestlé‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. אוהב/ת אוכל, טרנדים ושיווק ? החטיבה הקולינרית של קבוצת אסם Nestlé מחפשת סטודנט/ית לשיווק שרוצה לצבור ניסיון אמיתי ולהיות חלק מהמותגים והמוצרים שנמצאים כמעט בכל בית בישראל. מה מחכה לך אצלנו ? השתלבות בפרויקטים שיווקיים מגוונים תמיכה בהשקות מוצרים וחדשנות ניתוח מגמות שוק, קטגוריות ופעילויות השקה עבודה מול ממשקים רבים בארגון הזדמנות ללמוד מקרוב איך בונים ומפתחים מותגים מובילים מה אנחנו מחפשים ? סטודנט/ית לשיווק / תקשורת / כלכלה / מנהל עסקים (שנה ב' ומעלה) אנגלית ברמה גבוהה חשיבה אנליטית ויכולת עבודה עם נתונים זמינות ל-3–4 ימי עבודה בשבוע נכונות למשרה זמנית למשך שנה מיקום: א.ת. חבל מודיעין (שוהם) נדרשת הגעה עצמאית. Show more Show less רמת ותק ברמה בינונית סוג תעסוקה משרה חלקית תעשיות Food and Beverage Services הפניות מגדילות את סיכוייכם להתראיין פי Nestlé 2 ראה את מי שאתה מכיר",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4496463997",
-   "site": "linkedin",
-   "listTitle": "Materials and Processes Engineering Student",
-   "query": "industrial engineering student",
-   "url": "https://www.linkedin.com/jobs/view/4496463997/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "Materials and Processes Engineering Student Elbit Systems Israel Karmiel לפני ‏6‏ ‏שעות‏ 34 מועמדים ראה מי Elbit Systems Israel שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Materials and Processes Engineering Student‏ ב ‏Elbit Systems Israel‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. We are looking for For our Elbit Cyclone site in Bar-Lev Industrial Zone, we are looking for a Materials and Processes Engineering Student within the Aerospace division. In this role, you will be part of an engineering team working across a wide range of manufacturing processes and advanced materials, gaining hands-on exposure to the defense aerospace industry. If you are a student who wants to learn, grow, and make an impact in a professional and challenging environment – come start your journey with us In this role you will Provide engineering support across various manufacturing processes in the areas of metals, coatings, composite materials, and polymers Monitor and control process parameters and laboratory testing Characterize materials according to customer requirements and implement them in production Write process execution specifications in accordance with aerospace standards and customer specifications Requirements Student pursuing a BSc in Materials Engineering, end of second year or above, preference for third year Academic knowledge of composite materials - advantage Very high-level English proficiency Ability to analyze data with attention to detail, working in accordance with procedures and specifications Strong self-learning ability, teamwork skills, and readiness for intensive and challenging work Only relevant applications will be answered #Karmiel Show more Show less רמת ותק לא ישים סוג תעסוקה תקופת התמחות תעשיות Defense and Space Manufacturing הפניות מגדילות את סיכוייכם להתראיין פי Elbit Systems Israel 2 ראה את מי שאתה מכיר",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4505883129",
-   "site": "linkedin",
-   "listTitle": "Quality Control Engineer- Junior",
-   "query": "industrial engineering student",
-   "url": "https://www.linkedin.com/jobs/view/4505883129/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "Quality Control Engineer- Junior Stratasys Kiryat Gat לפני ‏4‏ ‏שעות‏ להיות בין 25 הראשונים מועמדים ראה מי Stratasys שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Quality Control Engineer- Junior‏ ב ‏Stratasys‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Stratasys is a world leader in 3D printing! Stratasys is leading the global shift to additive manufacturing with innovative 3D printing solutions for industries such as aerospace, automotive, consumer products and healthcare. Through smart and connected 3D printers, polymer materials, a software ecosystem, and parts on demand, Stratasys solutions deliver competitive advantages at every stage in the product value chain. The world’s leading organizations turn to Stratasys to transform product design, bring agility to manufacturing and supply chains, and improve patient care. Stratasys is looking for a Junior Quality Control Engineer to join our Systems Manufacturing Plant. In this role, you will support quality control activities throughout the manufacturing process, ensuring product quality, compliance with quality standards, and continuous improvement. You will work closely with production, engineering, and other cross-functional teams to identify quality issues and support effective solutions. What You'll Do Perform incoming (IQC), in-process, and final quality inspections of components and systems. Identify, document, and manage nonconformities and support MRB processes. Support Quality Management System (QMS) activities, including quality procedures, deviations, and engineering changes (ECO/ECR). Monitor manufacturing and assembly processes to ensure compliance with quality requirements. Conduct routine quality audits on production lines and support corrective actions. Review production documentation and support finished goods release. Collaborate with cross-functional teams to improve product quality and manufacturing processes. What You'll Need B.Sc. in Industrial Engineering and Management. 1 year of experience in quality control, quality engineering, manufacturing, or a related technical field. Familiarity with quality control processes, inspection methods, and manufacturing enviro",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+   "pageTitle": "דרושים משרת סטודנט /ית - רכז /ת מאגרי מידע בתחום דוברות ויחסי ציבור ברחובות | AllJobs | משרה 8938451",
+   "text": "דרושים משרת סטודנט /ית - רכז /ת מאגרי מידע בתחום דוברות ויחסי ציבור ברחובות | AllJobs | משרה 8938451 דרושים » סטודנטים » משרת סטודנט /ית - רכז /ת מאגרי מידע בתחום דוברות ויחסי ציבור משרות על המפה בדיקת קורות חיים הפוך ללקוח VIP כדי לצפות במשרות בקליק, העלה קובץ קורות חיים: הכנס שם לקובץ קורות חיים המשך רגע, משהו חסר! נשאר לך להשלים רק עוד פרט אחד: איפה אתה גר: שירות זה פתוח ללקוחות בלבד במה היית רוצה לעבוד? איפה היית רוצה לעבוד? דרושים סטודנטים עבודה משרדית - מתאים גם לסטודנטים כל החברות דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה 2 ימים משרת סטודנט /ית - רכז /ת מאגרי מידע בתחום דוברות ויחסי ציבור מכון ויצמן למדע מיקום המשרה: רחובות סוג משרה: משרה מלאה ו עבודות ללא קורות חיים מתן סיוע שוטף בתחום הדוברות ויחסי הציבור במכון ויצמן למדע. ליווי צוותי תקשורת וצילום בקמפוס כולל טיפול לוגיסטי בכל הקשור לצילומים בשטח המכון. מעקב אחר עיתונים ואתרי תקשורת בארץ ובחו\"ל באופן יומיומי וכתיבת דו\"ח סיכום שבועי של סיקור המכון בתקשורת. סיוע במעקב אחרי הפצת הודעות לעיתונות, תחזוקת רשימות תפוצה. דרישות: סטודנט/ית למדעי הרוח והחברה בשנה ראשונה או שניה ללימודים. זמינות ל-3-3.5 ימים בשבוע. שליטה מעולה בעברית ובאנגלית ויכולת כתיבה מוכחת. הכרות בסיסית של גופי תקשורת בארץ (עיתונים, אתרי חדשות). עצמאות בסביבת אופיס ויכולת למידה של תוכנות מחשב נוספות המשרה מיועדת לנשים ולגברים כאחד. לעוד משרות ומידע על מכון ויצמן למדע > הסתר הגשת מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8938451 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה משרות חברה שלח משרה למייל דיווח על תוכן לא הולם או מפלה משרות דומות שיכולות לעניין אותך דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה משרה בלעדית לפני 1 שעות סטודנט.ית - אחראי.ת סריקת מסמכים לצוות ספקים- תחום הנה\"ח במכון ויצמן למדע מכון ויצמן למדע מיקום המשרה: רחובות סוג משרה: מספר סוגים משרה חלקית מתאים גם לסטודנטים מתאים גם לאנשים עם מוגבלות עבודות ללא קורות חיים מכון ויצמן למדע מגייס סטודנט.ית לתפקיד אחראי.ת סריקת מסמכים בצוות ספקים, תחום הנה\"ח למשרה חלקית במסגרת התפקיד: * סריקת מסמכים המקושרים להזמנות רכש והתקשרויות פנימיות וטיפול שוטף בהם * תקשורת שוטפת ומתן מענה לממשקים שונים במחלקות הפנימיות במכון ומחוצה לו * העבודה הנה במשרה חלקית בהיקף של 3 ימים בשבוע- עד 120 שעות חודשיות דרישות: * סטודנט.ית לתואר ראשון (לימודים בתחום פיננסי- יתרון) * יתרת לימודים של שנה לפחות * יכולת עבודה בהיקף של 3 ימים בשבוע (עד 120 שעות חודישות) * רצינות, תשומת לב לפרטים ורצון ונכונות לעבודה מרובת ממשקים המשרה מיועדת לנשים ולגברים כאחד. לעוד משרות ומידע על מכון ויצמן למדע > עוד ... הגשת מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8290915 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה משרות חברה שלח משרה למייל דיווח על תוכן לא הולם או מפלה דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה",
+   "fetchedAt": "2026-12-30T11:30:21.089509+00:00"
   },
   {
    "key": "li4496759884",
@@ -164,7 +124,7 @@
    "status": 429,
    "pageTitle": "",
    "text": "",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+   "fetchedAt": "2026-12-30T11:30:21.089509+00:00"
   },
   {
    "key": "li4496319888",
@@ -179,112 +139,7 @@
    "status": 429,
    "pageTitle": "",
    "text": "",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4495185708",
-   "site": "linkedin",
-   "listTitle": "סטודנט/ית להנדסת אוטומציה",
-   "query": "industrial engineering student",
-   "url": "https://www.linkedin.com/jobs/view/4495185708/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "סטודנט/ית להנדסת אוטומציה PepsiCo Rahat לפני ‏6‏ ‏ימים‏ 63 מועמדים ראה מי PepsiCo שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏סטודנט/ית להנדסת אוטומציה‏ ב ‏PepsiCo‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. תיאור משרה סודהסטרים מגייסת סטודנט/ית להנדסת אוטומציה לעבודה באתר התפעול של החברה בלהבים תיאור התפקיד: איפיון בקרתי של מכונות ותשתיות PLC (תכנות בקרים מתכונתים) בניית מסכים למערכת SCADA עבודה מול ממשקים פנים ארגוניים- מחלקות הנדסה מפעליים. תמיכה בפעילויות היומיומיות. זמינות ל100-120 שעות חודשיות (יומיים-שלושה בשבוע) דרישות דרישות: סטודנטי/ת להנדסת חשמל/מכונות שנת לימודים שלישית והלאה יכולות עבודה עם מחשב ומערכות Ofiice רצון ללמוד ולעבוד עם TIA Portal, WinCC,Cimplicity Responsibilities (English) SodaStream is looking for an Automation Engineering Student to join our Operations site in Lehavim, Israel. Job Description: Define control system requirements for machines and infrastructure. PLC programming (Programmable Logic Controllers). Develop and design screens for SCADA systems. Collaborate with internal stakeholders, including plant engineering departments. Support daily operational activities. Availability for 100–120 hours per month (2–3 days per week). #SodaStream Qualifications (English) Job Requirements: Student pursuing a degree in Electrical or Mechanical Engineering. Currently in the third year of studies or above. Good computer skills and proficiency in Microsoft Office applications. Willingness to learn and work with TIA Portal, WinCC, and Cimplicity. Show more Show less רמת ותק לא ישים סוג תעסוקה משרה מלאה תעשיות Manufacturing ו-Food and Beverage Services הפניות מגדילות את סיכוייכם להתראיין פי PepsiCo 2 ראה את מי שאתה מכיר",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4505885002",
-   "site": "linkedin",
-   "listTitle": "Assembly - Mechanical Student",
-   "query": "industrial engineering student",
-   "url": "https://www.linkedin.com/jobs/view/4505885002/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "Assembly - Mechanical Student OpticSolution Yad Binyamin לפני ‏5‏ ‏שעות‏ להיות בין 25 הראשונים מועמדים ראה מי OpticSolution שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Assembly - Mechanical Student‏ ב ‏OpticSolution‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Location: Yad Binyamin Job Description: Assembling machine sub-assemblies/assemblies in the high-tech industry Working with computer software Teamwork Working in cleanrooms Job Requirements: Student of Mechanical Engineering or Mechatronics – Mandatory Technical experience/knowledge (familiarity with basic hand tools) Good technical English – Advantage Proficiency in working with computers and software relevant to the field Technical aptitude, precision, personal responsibility, teamwork, and strong collaboration skills Key Highlights: Training Period: Requires a 1.5-month training phase during morning shifts, 7:30 AM – 4:30 PM (flexible). Availability for this training period is mandatory. Post-Training Schedule: Evening shifts from 4:00 PM – 11:00 PM or 5:00 PM – 12:00 AM, at least 3 times a week. Show more Show less רמת ותק לא ישים סוג תעסוקה משרה מלאה תעשיות Industrial Machinery Manufacturing הפניות מגדילות את סיכוייכם להתראיין פי OpticSolution 2 ראה את מי שאתה מכיר",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4504652391",
-   "site": "linkedin",
-   "listTitle": "Fraud &amp; Risk Analyst Intern",
-   "query": "business analyst student",
-   "url": "https://www.linkedin.com/jobs/view/4504652391/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "Fraud & Risk Analyst Intern Intuit Petah Tikva לפני ‏6‏ ‏ימים‏ מעל 200 מועמדים ראה מי Intuit שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Fraud & Risk Analyst Intern‏ ב ‏Intuit‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. Overview Opportunity to join Intuit's Trust & Safety Policy & Investigation group and help power prosperity of small and medium businesses around the world Get hands-on exposure to both fraud/content policy and fraud investigations across QuickBooks products and flows, working alongside senior analysts in a mission-based, cross-functional team Learn to use advanced analytical and AI tools to help detect, investigate and mitigate fraud and abuse in products with millions of users Responsibilities Support fraud and product abuse investigations: help investigate, analyze and research suspicious activity using data and analytical tools, under the guidance of senior investigators Support policy work: help analyze policy performance, assist in drafting and testing policy/rule changes, and help monitor the impact of existing fraud and content policies Assist with ad-hoc data analysis and reporting to support both the policy and investigation functions Help document findings and investigation/policy methods, and present results to the team Qualifications Currently pursuing a BA/BS in Industrial Engineering, Economics, Accounting, Computer Science or a similar quantitative field Strong analytical skills and interest in data-driven problem solving Basic knowledge of SQL - advantage Familiarity with AI tools, or strong interest in learning to use them for analysis and automation Able to express ideas clearly, both in writing and verbally Curious, detail-oriented, and able to see the bigger picture behind individual cases or data points Proactive, with a \"can do\" approach and ability to work independently once ramped up Team player with strong interpersonal skills, comfortable working across global teams Strong English skills (written and spoken) for day-to-day work with global teams in Israel and the US Intuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligi",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4498142805",
-   "site": "linkedin",
-   "listTitle": "Game Economy Analyst",
-   "query": "business analyst student",
-   "url": "https://www.linkedin.com/jobs/view/4498142805/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "Game Economy Analyst SciPlay Tel Aviv-Yafo לפני ‏5‏ ‏ימים‏ מעל 200 מועמדים ראה מי SciPlay שכר עבור תַפְקִיד זה הגשת מועמדות הצטרפו או התחברו כדי למצוא את המשרה הבאה שלכם הצטרף כדי להגיש מועמדות לתפקיד ‏Game Economy Analyst‏ ב ‏SciPlay‏ דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. SciPlay is a leading developer and publisher of digital games on mobile and web platforms, providing highly entertaining free-to-play games that millions of people play every day for their authenticity, engagement and fun. SciPlay currently offers nine core games, including social casino games Jackpot Party Casino, Gold Fish Casino Slots, Hot Shot Casino and Quick Hit Slots, and casual games MONOPOLY Slots, Bingo Showdown, 88 Fortunes Slots, Backgammon Live and Solitaire Pet Adventure with offices all over the world! Position Summary As a Product Economy Analyst, you will play a key role in designing, analyzing, and optimizing the game’s economy. Combining advanced analytical capabilities, product thinking, and business understanding, you will help build a balanced and sustainable game economy that drives player engagement, retention, and monetization. You will work closely with Product, Monetization, and LiveOps teams, translating complex data and business insights into actionable product and economy decisions. Key Responsibilities Design, balance, and optimize game economy systems, including virtual currencies, resources, rewards, pricing, and progression mechanics. Develop economic models and simulations to forecast the impact of economy changes, new features, and monetization initiatives. Leverage large and complex data sets to identify player behavior patterns, economy trends, opportunities, and potential risks. Use advanced analytics, data mining, BI, and statistical tools, combined with critical and strategic thinking, to drive product growth. Translate business questions and strategic objectives into structured analytical approaches and actionable recommendations. Design and analyze A/B tests to evaluate the impact of product and economy changes on game performance. Continuously monitor product and economy KPIs, including resource flows, inflation, progression, engagement, retention, and monetization. Design and optimize",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4482066043",
-   "site": "linkedin",
-   "listTitle": "Junior account operations specialist",
-   "query": "operations student",
-   "url": "https://www.linkedin.com/jobs/view/4482066043/",
-   "people": [
-    "lior"
-   ],
-   "ok": true,
-   "status": 200,
-   "pageTitle": "",
-   "text": "Junior account operations specialist BrandShield Herzliya לפני ‏5‏ ‏ימים‏ מעל 200 מועמדים ראה מי BrandShield שכר עבור תַפְקִיד זה הגשת מועמדות שמירה דווח על עבודה זו השתמשו בבינה מלאכותית כדי להעריך את מידת ההתאמה שלכם קבל ייעוץ המבוסס על בינה מלאכותית לגבי עבודה זו ותכונות בלעדיות נוספות. האם אני מתאים לתפקיד הזה? התאם אישית את קורות החיים שלי היכנס כדי לגשת לעצות המבוססות על בינה מלאכותית (AI) דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להעריך את כישוריך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. היכנס כדי להתאים אישית את קורות החיים שלך דוא”ל או טלפון סיסמה הצגה שכחת סיסמה? התחברות התחברות בעזרת דוא“ל או פעם ראשונה שלך ב-LinkedIn? ‏ להצטרפות ‏ הלחיצה על ’המשך‘ להצטרפות או להתחברות מהווה את הסמכתך ל‏ הסכם המשתמש ‏, ל‏ מדיניות הפרטיות ‏ ול‏ מדיניות קובצי ה-Cookie ‏ של LinkedIn. BrandShield is looking for a Junior Account Operations specialist As a Junior Account Operations specialist you will: provide services to protect client intellectual property rights. Develop relationships with platforms, hosts, registrars, and others to improve efficiency in dealing with takedown requests and find new and innovative ways to better protect client interests. Provide statistics and other management information, including material for sales and marketing purpose Requirements: Bachelor’s degree or equivalent qualification in a relevant subject or relevant work experience for the role; High level of English language communication skills, both verbal and written, with the ability to communicate effectively with a range of audiences; Good working knowledge of Microsoft Office products Ability to conduct research online across a wide range of subjects; Ability to deliver reports and presentations to a high standard. Show more Show less רמת ותק ברמת מתחילים סוג תעסוקה משרה מלאה תעשיות Software Development הפניות מגדילות את סיכוייכם להתראיין פי BrandShield 2 ראה את מי שאתה מכיר",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4496475500",
-   "site": "linkedin",
-   "listTitle": "קניין.ית רכש תפעולי - משרת סטודנט.ית",
-   "query": "operations student",
-   "url": "https://www.linkedin.com/jobs/view/4496475500/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
-  },
-  {
-   "key": "li4504744060",
-   "site": "linkedin",
-   "listTitle": "NOC Operator | Student Position",
-   "query": "operations student",
-   "url": "https://www.linkedin.com/jobs/view/4504744060/",
-   "people": [
-    "lior"
-   ],
-   "ok": false,
-   "status": 429,
-   "pageTitle": "",
-   "text": "",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+   "fetchedAt": "2026-12-30T11:30:21.089509+00:00"
   },
   {
    "key": "li4506179011",
@@ -299,7 +154,37 @@
    "status": 429,
    "pageTitle": "",
    "text": "",
-   "fetchedAt": "2026-12-29T15:49:20.455647+00:00"
+   "fetchedAt": "2026-12-30T11:30:21.089509+00:00"
+  },
+  {
+   "key": "aj8963321",
+   "site": "alljobs",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8963321",
+   "listTitle": "Graphic Designer",
+   "query": "סטודנט עיצוב גרפי",
+   "people": [
+    "neta"
+   ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "דרושים Graphic Designer ברמת גן | AllJobs | משרה 8963321",
+   "text": "דרושים Graphic Designer ברמת גן | AllJobs | משרה 8963321 דרושים » עיצוב ותקשורת חזותית » Graphic Designer משרות על המפה בדיקת קורות חיים הפוך ללקוח VIP כדי לצפות במשרות בקליק, העלה קובץ קורות חיים: הכנס שם לקובץ קורות חיים המשך רגע, משהו חסר! נשאר לך להשלים רק עוד פרט אחד: איפה אתה גר: שירות זה פתוח ללקוחות בלבד במה היית רוצה לעבוד? איפה היית רוצה לעבוד? דרושים עיצוב ותקשורת חזותית גרפיקאי / ביצועיסט כל החברות דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה לפני 30 דקות Graphic Designer חברה חסויה Location: Ramat Gan Job Type: Full Time Were looking for a Graphic Designer to join our companys marketing design team and help shape how our brand shows up across the web, campaigns, events and social. Youll report to our Senior Brand Designer and own projects from brief to delivery, in a brand thats still evolving and has room for your ideas. What youll do Own design projects from brief to delivery: clarify the goal with stakeholders, explore directions, present your work and see it through to final files Lead the visual side of marketing campaigns, from the key visual to the full asset set across channels, sizes and formats Design website pages, sections and graphics, and prepare them for build in Webflow Create event and booth materials for conferences and company events: signage, swag, printed pieces and presentation visuals Design employer-branding and internal visuals with the People and Talent teams: hiring posts, culture content, office and holiday assets Design and polish presentation decks for marketing, sales and leadership Apply and help develop the company brand system : logos, color, type, iconography and imagery, and suggest improvements where it falls short Prepare production-ready files for print and digital, and keep design files and the asset library organized Manage several projects at once, set realistic timelines, and work independently with little hand-holding Hybrid: Yes Requirements: 2-4 years of graphic design experience, ideally in-house at a tech company or at an agency A degree or diploma in graphic or visual communication design (for example Shenkar, Bezalel, HIT, Vital, Minshar), or equivalent experience A strong portfolio with brand, campaign and digital work, showing clean layout, strong typography and close attention to detail Proven ability to run projects on your own from brief to delivery and to present your work to stakeholders Expert command of Figma and Adobe Creative Suite (Illustrator, Photoshop, InDesign) Experience working within a brand system, and helping extend it Good English, written and spoken: most of our materials and stakeholders are in English Organized and reliable under deadlines, open to feedback, and able to explain your design choices Familiarity and hands-on experience with Claude Code, and comfort using it in your day-to-day design and production work This position is open to all candidates. Hide הגשת מועמדות הגש מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8963321 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה שלח משרה למייל דיווח על תוכן לא הולם או מפלה משרות דומות שיכולות לעניין אותך דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מי",
+   "fetchedAt": "2026-12-30T11:30:21.089509+00:00"
+  },
+  {
+   "key": "aj8963308",
+   "site": "alljobs",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8963308",
+   "listTitle": "מעצב /ת טכני /ת לעיצוב פנים - אזור ירושלים",
+   "query": "מעצב מוצר",
+   "people": [
+    "neta"
+   ],
+   "ok": true,
+   "status": 200,
+   "pageTitle": "דרושים מעצב /ת טכני /ת לעיצוב פנים - אזור ירושלים בקרית גת | AllJobs | משרה 8963308",
+   "text": "דרושים מעצב /ת טכני /ת לעיצוב פנים - אזור ירושלים בקרית גת | AllJobs | משרה 8963308 דרושים » בניין, בינוי ותשתיות » מעצב /ת טכני /ת לעיצוב פנים - אזור ירושלים משרות על המפה בדיקת קורות חיים הפוך ללקוח VIP כדי לצפות במשרות בקליק, העלה קובץ קורות חיים: הכנס שם לקובץ קורות חיים המשך רגע, משהו חסר! נשאר לך להשלים רק עוד פרט אחד: איפה אתה גר: שירות זה פתוח ללקוחות בלבד במה היית רוצה לעבוד? איפה היית רוצה לעבוד? דרושים עיצוב ותקשורת חזותית עיצוב תעשייתי כל החברות דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה לפני 9 דקות מעצב /ת טכני /ת לעיצוב פנים - אזור ירושלים חברה חסויה מיקום המשרה: מספר מקומות קרית גת אשתאול מודיעין מכבים רעות בית שמש נס הרים מבשרת ציון צור הדסה ירושלים מעלה אדומים כפר אדומים פסגות סוג משרה: משרה מלאה דרוש /ה מעצב/ת טכני/ת לעיצוב פנים כפיפות: מעצב הפנים של החברה תחומי אחריות הכנה, תיקון ועדכון של תוכניות טכניות ב-AutoCAD הפיכת קונספט עיצובי לתוכניות מוכנות לביצוע ביקורים באתרי בנייה, מדידות ובדיקת הביצוע מול התוכניות תקשורת עם קבלנים וספקים בנושאים טכניים דרישות: ניסיון של 3 שנים לפחות בשרטוט טכני בעיצוב פנים או באדריכלות שליטה מלאה ב-AutoCAD ניסיון באתרי בנייה ובעבודה מול קבלנים עברית ואנגלית ברמה גבוהה סדר, דיוק ויכולת לעבוד באופן עצמאי בהנחיית מעצב הפנים של החברה חשוב! יש לצרף למועמדות תיק עבודות הכולל דוגמאות של תוכניות טכניות. * המשרה מיועדת לנשים ולגברים כאחד. הסתר הגשת מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8963308 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה שלח משרה למייל דיווח על תוכן לא הולם או מפלה משרות דומות שיכולות לעניין אותך דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למשרה לפני 54 דקות איקאה אשתאול מגייסת מעצב /ת מסחרי /ת! איקאה מיקום המשרה: מספר מקומות בית שמש ירושלים גדרה מודיעין מכבים רעות רחובות סוג משרה: משרה מלאה וללא ניסיון אנחנו מחפשים מעצב/ת פנים / מסחרי/ת עם תשוקה לעיצוב, חשיבה יצירתית ורצון ללמוד. זו ההזדמנות שלכם להשתלב בסביבה מקצועית, דינמית ומעוררת השראה! מה כולל התפקיד? אחריות על תכנון, עיצוב והעמדת תצוגות באולמות המכירה בהתאם לקונספט המותג תחזוקה שוטפת של אזורי התצוגה ושמירה על סטנדרטים גבוהים עבודה עם תוכנות תכנון והוצאה לפועל בשטח החנות ביצוע עבודות הקמה הכוללות תלייה, שימוש בכלי עבודה, עבודה בגובה (סולמות/במות הרמה) דרישות: תואר בתחום העיצוב - חובה ניסיון בתחום - יתרון משמעותי שליטה ב-SketchUp וב-AutoCAD - חובה שליטה ב-Revit - יתרון נכונות לעבודה פיזית כחלק מהתפקיד תיק עבודות המשרה מיועדת לנשים ולגברים כאחד. לעוד משרות ומידע על איקאה > עוד ... הגשת מועמדות עדכון קורות החיים לפני שליחה עדכון קורות החיים לפני שליחה 8792004 מחיקת משרה ללקוח VIP בלבד בטל מחיקת משרה שירות זה פתוח ללקוחות VIP בלבד רכוש חבילת שמירת משרה ביטול שמירה רכוש חבילת שתף משרה משרות חברה שלח משרה למייל דיווח על תוכן לא הולם או מפלה דיווח על תוכן לא הולם או מפלה שמך המלא מה השם שלך? מייל תיאור תיאור שליחה תודה על שיתוף הפעולה מודים לך שלקחת חלק בשיפור התוכן שלנו :) המשרה נמחקה תוכל לצפות בה בדף המשרות שלי המשרה הוחזרה לרשימת תוצאות החיפוש האם תרצה להסיר את המשרה מרשימת המשרות השמורות שלך? כן לא אירעה שגיאה בשליחת פרטיך למש",
+   "fetchedAt": "2026-12-30T11:30:21.089509+00:00"
   }
  ]
 }
